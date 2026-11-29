@@ -1,7 +1,7 @@
 # EasyPrivacySpecific
 #
 # Converted from - https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt
-# Last converted - Sat, 28 Nov 2026 07:40:32 +0000
+# Last converted - Sun, 29 Nov 2026 07:17:58 +0000
 #
 
 0.0.0.0 1rer.hummel.net
@@ -24,6 +24,7 @@
 0.0.0.0 adv.drtuber.com
 0.0.0.0 aegis.trovo.live
 0.0.0.0 affiliate.kinguin.net
+0.0.0.0 affiliates.purevpn.com
 0.0.0.0 alb.reddit.com
 0.0.0.0 als-svc.nytimes.com
 0.0.0.0 amethyst.6pm.com
@@ -56,6 +57,7 @@
 0.0.0.0 analytics.eip.telegraph.co.uk
 0.0.0.0 analytics.eternagame.org
 0.0.0.0 analytics.faceitanalytics.com
+0.0.0.0 analytics.fibwatch.com
 0.0.0.0 analytics.footballdb.com
 0.0.0.0 analytics.freemake.com
 0.0.0.0 analytics.gamesdrive.net
@@ -353,6 +355,7 @@
 0.0.0.0 grgnsht.nzxt.com
 0.0.0.0 grow.urbandictionary.network
 0.0.0.0 gtm.lercio.it
+0.0.0.0 gtm.mozilla.org
 0.0.0.0 gtm.wise.com
 0.0.0.0 gtm.xtb.com
 0.0.0.0 gtreus.aliexpress.com
@@ -376,6 +379,7 @@
 0.0.0.0 info.onwd.com
 0.0.0.0 ingest.coincodex.com
 0.0.0.0 ingest.make.rvohealth.com
+0.0.0.0 ingest.t3.codes
 0.0.0.0 ingress.linktr.ee
 0.0.0.0 insights-mxp-cdn.coursecareers.com
 0.0.0.0 insights.builderprofile.aws.dev
@@ -774,6 +778,7 @@
 0.0.0.0 thtk.temu.com
 0.0.0.0 tif.ionos.com
 0.0.0.0 tilanalytics.timesinternet.in
+0.0.0.0 tips.delt.io
 0.0.0.0 titanprod.narvar.com
 0.0.0.0 tms.abconsent.com
 0.0.0.0 tms.eharmony.ca
@@ -892,8 +897,6 @@
 0.0.0.0 substation.confection.io
 0.0.0.0 gj.mmstat.com
 0.0.0.0 oneid.mmstat.com
-0.0.0.0 affiliates.purevpn.com
-0.0.0.0 analytics.fibwatch.com
 0.0.0.0 bcdn-16c9d93d.bankofscotland.co.uk
 0.0.0.0 cfa.fidelity.com
 0.0.0.0 check2.bankofscotland.co.uk
@@ -912,27 +915,26 @@
 0.0.0.0 customer.homedepot.com
 0.0.0.0 drfdisvc.walmart.com
 0.0.0.0 event.evtm.53.com
-0.0.0.0 gtm.mozilla.org
 0.0.0.0 idhtm.bb.com.br
 0.0.0.0 idstatus.sky.com
 0.0.0.0 img2021.navyfederal.org
 0.0.0.0 imgs.signifyd.com
-0.0.0.0 ingest.t3.codes
 0.0.0.0 l.ca.ovhcloud.com
 0.0.0.0 log-185a61e7.bendigobank.com.au
 0.0.0.0 log-2ffe60ee.westpac.com.au
 0.0.0.0 o-api.hotukdeals.com
+0.0.0.0 ocs.ameriprise.com
 0.0.0.0 olacontent.schwab.com
 0.0.0.0 qfp.intuit.com
 0.0.0.0 rba-screen.healthsafe-id.com
 0.0.0.0 rsx.afterpay.com
 0.0.0.0 svc2.sc.com
-0.0.0.0 tips.delt.io
 0.0.0.0 tm-eps.neutrino.nu
 0.0.0.0 tmetrix.my.chick-fil-a.com
 0.0.0.0 tmx.bestbuy.com
 0.0.0.0 tmx.td.com
 0.0.0.0 trc-events.taboola.com
+0.0.0.0 u44.pnc.com
 0.0.0.0 u46.pnc.com
 0.0.0.0 u47.pnc.com
 0.0.0.0 w-profiling.cibc.com
