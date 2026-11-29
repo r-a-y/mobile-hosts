@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Sat, 28 Nov 2026 07:40:30 +0000
+# Last converted - Sun, 29 Nov 2026 07:17:56 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -119620,6 +119620,7 @@
 0.0.0.0 nitrojiveband.com
 0.0.0.0 noblecables.com
 0.0.0.0 noblefellow.com
+0.0.0.0 nobleflash.com
 0.0.0.0 nodenotify.com
 0.0.0.0 nodethisweek.com
 0.0.0.0 noiselessplough.com
@@ -120864,6 +120865,7 @@
 0.0.0.0 yogatryout.com
 0.0.0.0 youanonymous.com
 0.0.0.0 youcandrawanything.com
+0.0.0.0 yougamma.com
 0.0.0.0 yourgiftedbaby.com
 0.0.0.0 yourlifedream.com
 0.0.0.0 yourownexpert.com
