@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Sun, 29 Nov 2026 07:17:56 +0000
+# Last converted - Mon, 30 Nov 2026 08:07:45 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -120532,6 +120532,7 @@
 0.0.0.0 tempowraps.com
 0.0.0.0 temptteam.com
 0.0.0.0 tendertest.com
+0.0.0.0 tenfashions.com
 0.0.0.0 tenhourweek.com
 0.0.0.0 tennistie.com
 0.0.0.0 tentpick.com
