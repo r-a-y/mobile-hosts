@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
-# Last converted - Thu, 12 Nov 2026 07:04:38 +0000
+# Last converted - Wed, 02 Dec 2026 21:35:38 +0000
 #
 
 0.0.0.0 adx-open-service.youku.com
@@ -924,6 +924,9 @@
 0.0.0.0 smilered.com
 0.0.0.0 cloudads-a.akamaihd.net
 0.0.0.0 https-filtering-check.adtidy.org
+0.0.0.0 adimage.bwton.com
+0.0.0.0 adwangmail.com
+0.0.0.0 bid.buluken.com
 0.0.0.0 api.plyair.com
 0.0.0.0 gamaibids.com
 0.0.0.0 gamerplay67.space
