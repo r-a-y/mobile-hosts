@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Tue, 01 Dec 2026 15:58:36 +0000
+# Last converted - Wed, 02 Dec 2026 21:35:43 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,7 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 bids.ws
 0.0.0.0 pv-track.venatus.com
 0.0.0.0 cdn.diginetica.net
 0.0.0.0 clerk-telemetry.com
@@ -113835,7 +113836,6 @@
 0.0.0.0 api.lingx.top
 0.0.0.0 app.analyzza.com
 0.0.0.0 app.cdnproxy1.top
-0.0.0.0 app.heartbeat.chat
 0.0.0.0 app.ownmailserver.com
 0.0.0.0 app.tandra.uk
 0.0.0.0 app.telledit.com
@@ -119612,6 +119612,7 @@
 0.0.0.0 essential-apps-analytics.herokuapp.com
 0.0.0.0 d10vy5gom1ed53.cloudfront.net
 0.0.0.0 um-public-panel-prod.s3.amazonaws.com
+0.0.0.0 otel-collector.lo.lenta.tech
 0.0.0.0 pisano.com.tr
 0.0.0.0 emrld.cc
 0.0.0.0 o11y-proxy-otel-frontend.meli.com
@@ -120845,6 +120846,7 @@
 0.0.0.0 allthelogs.com
 0.0.0.0 alltypo.com
 0.0.0.0 alluringbucket.com
+0.0.0.0 allycode.com
 0.0.0.0 allycoop.com
 0.0.0.0 almondbuns.com
 0.0.0.0 alohamiles.com
@@ -121041,6 +121043,7 @@
 0.0.0.0 boldbars.com
 0.0.0.0 bonuscomplex.com
 0.0.0.0 bookbeef.com
+0.0.0.0 bookroadtest.com
 0.0.0.0 boomboomcloud.com
 0.0.0.0 boostbehavior.com
 0.0.0.0 boredcrown.com
@@ -121224,6 +121227,7 @@
 0.0.0.0 cloverkeys.com
 0.0.0.0 clumsycar.com
 0.0.0.0 clutchcourses.com
+0.0.0.0 coachingalerts.com
 0.0.0.0 coalkitchen.com
 0.0.0.0 coalmerchants.com
 0.0.0.0 coastersim.com
@@ -121814,6 +121818,7 @@
 0.0.0.0 gracefulmilk.com
 0.0.0.0 grainmass.com
 0.0.0.0 gramcaptain.com
+0.0.0.0 grammarbaby.com
 0.0.0.0 grandfatherguitar.com
 0.0.0.0 grandkingdom.com
 0.0.0.0 granlite.com
