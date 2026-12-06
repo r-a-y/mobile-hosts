@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Sat, 05 Dec 2026 07:37:34 +0000
+# Last converted - Sun, 06 Dec 2026 07:24:34 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,8 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 stats.bingr.one
+0.0.0.0 wstats.cyou
 0.0.0.0 pv-track.pxtrkapp.com
 0.0.0.0 nmgassets.com
 0.0.0.0 bids.ws
@@ -121261,6 +121263,7 @@
 0.0.0.0 cosplaygalaxy.com
 0.0.0.0 costumeoffers.com
 0.0.0.0 costwinner.com
+0.0.0.0 countercommon.com
 0.0.0.0 couponbright.com
 0.0.0.0 couponrail.com
 0.0.0.0 courageousbaby.com
@@ -121337,9 +121340,11 @@
 0.0.0.0 dandyglow.com
 0.0.0.0 dapperdiscussion.com
 0.0.0.0 darkartsyoga.com
+0.0.0.0 darklinear.net
 0.0.0.0 darngavel.com
 0.0.0.0 dashingdrop.com
 0.0.0.0 dataconsumed.com
+0.0.0.0 datagrapes.com
 0.0.0.0 datapickles.com
 0.0.0.0 datastoried.com
 0.0.0.0 daybreaklights.com
@@ -121426,6 +121431,7 @@
 0.0.0.0 dotshellmain.com
 0.0.0.0 doubtdrawer.com
 0.0.0.0 dq95d35.com
+0.0.0.0 dragcal.com
 0.0.0.0 dragonbats.com
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
