@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Sun, 06 Dec 2026 07:24:34 +0000
+# Last converted - Mon, 07 Dec 2026 07:58:42 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -121447,6 +121447,7 @@
 0.0.0.0 drydrum.com
 0.0.0.0 dryerwasher.com
 0.0.0.0 dualping.com
+0.0.0.0 duckshelf.com
 0.0.0.0 duetcode.com
 0.0.0.0 dusthorses.com
 0.0.0.0 dustydime.com
@@ -121461,6 +121462,7 @@
 0.0.0.0 earthyfarm.com
 0.0.0.0 eastcapelots.com
 0.0.0.0 eastpalms.com
+0.0.0.0 eaststanders.com
 0.0.0.0 easysecurity.net
 0.0.0.0 easysyncnews.com
 0.0.0.0 eatablesquare.com
@@ -121478,11 +121480,13 @@
 0.0.0.0 effulgenttempest.com
 0.0.0.0 eggexperts.com
 0.0.0.0 eggrecipe.com
+0.0.0.0 eightcolor.com
 0.0.0.0 eightgreens.com
 0.0.0.0 eighthlayer.net
 0.0.0.0 elasticchange.com
 0.0.0.0 elderlytown.com
 0.0.0.0 elegantboulevard.com
+0.0.0.0 elitealb.com
 0.0.0.0 elusivebreeze.com
 0.0.0.0 elusivecascade.com
 0.0.0.0 embellishedmeadow.com
