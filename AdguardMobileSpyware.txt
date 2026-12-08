@@ -1,13 +1,14 @@
 # AdguardMobileSpyware
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt
-# Last converted - Fri, 04 Dec 2026 01:00:25 +0000
+# Last converted - Tue, 08 Dec 2026 10:52:31 +0000
 #
 
 0.0.0.0 adeventtracker.spotify.com
 0.0.0.0 do-not-tracker.org
 0.0.0.0 eviltracker.net
 0.0.0.0 trackersimulator.org
+0.0.0.0 matk.temu.com
 0.0.0.0 ads-api.x.com
 0.0.0.0 ads-api.twitter.com
 0.0.0.0 ntracker-collector.naver.com
@@ -110,6 +111,7 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
+0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 model-api.learnings.ai
 0.0.0.0 appmetrica.sovcombank.ru
 0.0.0.0 pp3-sdkdata-v2.profilepassport.jp
