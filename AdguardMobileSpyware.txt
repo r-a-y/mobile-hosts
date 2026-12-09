@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt
-# Last converted - Tue, 08 Dec 2026 10:52:31 +0000
+# Last converted - Wed, 09 Dec 2026 11:11:02 +0000
 #
 
 0.0.0.0 adeventtracker.spotify.com
@@ -111,7 +111,8 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
-0.0.0.0 beacon.logging.zozo.com
+0.0.0.0 classify-app-in.allawnos.com
+0.0.0.0 logging.zozo.com
 0.0.0.0 model-api.learnings.ai
 0.0.0.0 appmetrica.sovcombank.ru
 0.0.0.0 pp3-sdkdata-v2.profilepassport.jp
@@ -661,6 +662,7 @@
 0.0.0.0 conff.dc.oppomobile.com
 0.0.0.0 dragate.dc.oppomobile.com
 0.0.0.0 esa-reg-eup.myoppo.com
+0.0.0.0 obus-conf-in.heytapmobile.com
 0.0.0.0 obus-in.dc.heytapmobile.com
 0.0.0.0 adx-in.ads.heytapmobile.com
 0.0.0.0 dragate-in-dc.heytapmobile.com
