@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Tue, 08 Dec 2026 10:52:36 +0000
+# Last converted - Wed, 09 Dec 2026 11:11:07 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,8 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 dm.slim01.jp
+0.0.0.0 t.fullres.net
 0.0.0.0 stats.bingr.one
 0.0.0.0 wstats.cyou
 0.0.0.0 pv-track.pxtrkapp.com
@@ -115625,6 +115627,7 @@
 0.0.0.0 stats.eddycode.dev
 0.0.0.0 stats.edlinkremote.com
 0.0.0.0 stats.elcrucerista.es
+0.0.0.0 stats.eliasruiz.com
 0.0.0.0 stats.empor.fi
 0.0.0.0 stats.epaulis.fr
 0.0.0.0 stats.eprojekt.design
@@ -120744,7 +120747,8 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
-0.0.0.0 beacon.logging.zozo.com
+0.0.0.0 classify-app-in.allawnos.com
+0.0.0.0 logging.zozo.com
 0.0.0.0 model-api.learnings.ai
 0.0.0.0 appmetrica.sovcombank.ru
 0.0.0.0 pp3-sdkdata-v2.profilepassport.jp
@@ -121291,6 +121295,7 @@
 0.0.0.0 conff.dc.oppomobile.com
 0.0.0.0 dragate.dc.oppomobile.com
 0.0.0.0 esa-reg-eup.myoppo.com
+0.0.0.0 obus-conf-in.heytapmobile.com
 0.0.0.0 obus-in.dc.heytapmobile.com
 0.0.0.0 adx-in.ads.heytapmobile.com
 0.0.0.0 dragate-in-dc.heytapmobile.com
@@ -122653,6 +122658,7 @@
 0.0.0.0 firsthoughtstudios.com
 0.0.0.0 firstscreenshot.com
 0.0.0.0 fishersfinds.com
+0.0.0.0 fishingheart.com
 0.0.0.0 fishingrodsgalore.com
 0.0.0.0 fishspies.com
 0.0.0.0 fitgreatest.com
@@ -122929,6 +122935,8 @@
 0.0.0.0 hospitablehall.com
 0.0.0.0 hospitablehat.com
 0.0.0.0 hostchutney.com
+0.0.0.0 hotelcloset.com
+0.0.0.0 houseahoy.com
 0.0.0.0 housewheels.com
 0.0.0.0 howdoesthislook.com
 0.0.0.0 howglam.com
@@ -122951,6 +122959,7 @@
 0.0.0.0 ideamornings.com
 0.0.0.0 idlecollect.com
 0.0.0.0 idsmodules.com
+0.0.0.0 iguanaowners.com
 0.0.0.0 illinvention.com
 0.0.0.0 illustriousoatmeal.com
 0.0.0.0 imagebuffer.com
@@ -123067,6 +123076,7 @@
 0.0.0.0 lamplow.com
 0.0.0.0 landkarts.com
 0.0.0.0 landlordspy.com
+0.0.0.0 landsizes.com
 0.0.0.0 landsuites.com
 0.0.0.0 landwestern.com
 0.0.0.0 largebrass.com
