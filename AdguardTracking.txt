@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Wed, 09 Dec 2026 11:11:07 +0000
+# Last converted - Thu, 10 Dec 2026 14:22:18 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -114598,6 +114598,7 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 leo-common.hepsiburada.com
 0.0.0.0 u.gh-proxy.com
 0.0.0.0 datahighway-web.fancode.com
 0.0.0.0 observability.x5.ru
@@ -117640,6 +117641,7 @@
 0.0.0.0 tracker-beam.aktuality.sk
 0.0.0.0 collector.fullxh.com
 0.0.0.0 collector.xhamster.com
+0.0.0.0 clumsy.xhamster.com
 0.0.0.0 ss.samolet.ru
 0.0.0.0 agent-server.sc-api.seaart.ai
 0.0.0.0 reqstat.api.mega.co.nz
@@ -122614,6 +122616,7 @@
 0.0.0.0 fastenfather.com
 0.0.0.0 fasterfineart.com
 0.0.0.0 fasterjson.com
+0.0.0.0 fastertrain.com
 0.0.0.0 fastwebtrends.com
 0.0.0.0 fatcoil.com
 0.0.0.0 faucetfoot.com
@@ -123092,17 +123095,20 @@
 0.0.0.0 lazylivingroom.com
 0.0.0.0 lazypecan.com
 0.0.0.0 ldrws.com
+0.0.0.0 leadlatte.com
 0.0.0.0 leafpilot.com
 0.0.0.0 leaplunchroom.com
 0.0.0.0 leapquick.com
 0.0.0.0 leftliquid.com
 0.0.0.0 lemonsandjoy.com
 0.0.0.0 lessonsnetwork.com
+0.0.0.0 letsruminate.com
 0.0.0.0 libraryfacts.com
 0.0.0.0 libraryvalue.com
 0.0.0.0 lidsmarket.com
 0.0.0.0 lifecoverdirect.com
 0.0.0.0 liftedknowledge.com
+0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighttalon.com
 0.0.0.0 lightwars.com
@@ -123111,6 +123117,7 @@
 0.0.0.0 limecodesign.com
 0.0.0.0 limepeal.com
 0.0.0.0 limitowl.com
+0.0.0.0 limotrolley.com
 0.0.0.0 linksoutside.com
 0.0.0.0 linkstable.com
 0.0.0.0 littlegeese.com
@@ -123188,6 +123195,7 @@
 0.0.0.0 manyfishes.com
 0.0.0.0 mapbasin.com
 0.0.0.0 mapcommand.com
+0.0.0.0 maptensor.com
 0.0.0.0 marblediscussion.com
 0.0.0.0 marbleseeds.com
 0.0.0.0 marinechurch.com
