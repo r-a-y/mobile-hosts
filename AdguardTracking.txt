@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Fri, 11 Dec 2026 14:57:26 +0000
+# Last converted - Sat, 12 Dec 2026 14:43:44 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,8 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 stats.crustat.com
+0.0.0.0 events.easyterra.com
 0.0.0.0 dm.slim01.jp
 0.0.0.0 t.fullres.net
 0.0.0.0 stats.bingr.one
@@ -114598,6 +114600,7 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 prod.events.mwm-publishing-platform.mwmwebapis.com
 0.0.0.0 umami.reelix.ac
 0.0.0.0 analytics.cinecat.eu
 0.0.0.0 leo-common.hepsiburada.com
@@ -122475,6 +122478,7 @@
 0.0.0.0 dragonbats.com
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
+0.0.0.0 dramajib.com
 0.0.0.0 dramaticdirection.com
 0.0.0.0 dreamsdome.com
 0.0.0.0 driedwheat.com
@@ -122583,6 +122587,7 @@
 0.0.0.0 exhibitsneeze.com
 0.0.0.0 exitblocked.com
 0.0.0.0 expansioneggnog.com
+0.0.0.0 expertfang.com
 0.0.0.0 exportdialog.com
 0.0.0.0 extracover.net
 0.0.0.0 extractobservation.com
@@ -123474,6 +123479,7 @@
 0.0.0.0 panickypancake.com
 0.0.0.0 panoramicplane.com
 0.0.0.0 papamug.com
+0.0.0.0 paperjig.com
 0.0.0.0 parallelbulb.com
 0.0.0.0 parchedsofa.com
 0.0.0.0 parentpicture.com
@@ -123512,10 +123518,12 @@
 0.0.0.0 pigmentpaper.com
 0.0.0.0 pinchsquirrel.com
 0.0.0.0 pincourse.com
+0.0.0.0 pingiris.com
 0.0.0.0 pingprove.com
 0.0.0.0 pingsurvey.com
 0.0.0.0 pinsearcher.com
 0.0.0.0 pipadvance.com
+0.0.0.0 pipeopal.com
 0.0.0.0 pipsgain.com
 0.0.0.0 piquantgrove.com
 0.0.0.0 piquantmeadow.com
@@ -123539,7 +123547,9 @@
 0.0.0.0 playerscache.com
 0.0.0.0 playfulriver.com
 0.0.0.0 playwarren.com
+0.0.0.0 plazabots.com
 0.0.0.0 pleasantpump.com
+0.0.0.0 plotbest.com
 0.0.0.0 plotparent.com
 0.0.0.0 plotrabbit.com
 0.0.0.0 pluckypocket.com
