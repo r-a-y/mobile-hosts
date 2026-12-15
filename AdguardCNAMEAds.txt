@@ -1,7 +1,7 @@
 # AdguardCNAMEAds
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/cname-trackers/master/data/combined_disguised_ads.txt
-# Last converted - Tue, 08 Dec 2026 10:52:33 +0000
+# Last converted - Tue, 15 Dec 2026 19:29:06 +0000
 #
 
 0.0.0.0 000c34b44b.1c3139f0ca.com
@@ -9,8 +9,6 @@
 0.0.0.0 004f7f2622.d1b0ccfa6c.com
 0.0.0.0 006cdb072c.57b7c28578.com
 0.0.0.0 00a154c916.48dd51f81a.com
-0.0.0.0 00d3f0bb66.ddd1cb4508.com
-0.0.0.0 00ef400e98.3a1ebd5d26.com
 0.0.0.0 0101434a46.6e8f64dd63.com
 0.0.0.0 014092798f.3d721db5a7.com
 0.0.0.0 01466b626e.b173280abe.com
@@ -34,6 +32,7 @@
 0.0.0.0 066b0fa5eb.64980aaffd.com
 0.0.0.0 067a2a55c5.2b3de9e8f4.com
 0.0.0.0 06b36b4508.5813e74b18.com
+0.0.0.0 06c1e78476.d5b93f5cc6.com
 0.0.0.0 06df67950b.cd2ef10dae.com
 0.0.0.0 08aa393741.700d5deaa5.com
 0.0.0.0 092dab5c34.ee06d8c0f3.com
@@ -93,7 +92,6 @@
 0.0.0.0 12.notify.bizonads-ssp.com
 0.0.0.0 12.notifysrv.com
 0.0.0.0 12114200.pix-cdn.org
-0.0.0.0 12454f109f.69b22afb80.com
 0.0.0.0 12b860b0f8.384b0a562f.com
 0.0.0.0 12ecc9c6fe.7d7eab9082.com
 0.0.0.0 13.notifysrv.com
@@ -108,11 +106,11 @@
 0.0.0.0 142801df41.ca2865fb41.com
 0.0.0.0 1461ff57a0.3f38ffbdb5.com
 0.0.0.0 147wei5b.2whnf9i15wthlf8.cyou
+0.0.0.0 14912224a7.48328f40df.com
 0.0.0.0 14b184caf9.459b6951ca.com
 0.0.0.0 14b560a8cd.fffcb81bb4.com
 0.0.0.0 14e1y82y.7ek4h9l8yqpxtz1.cyou
 0.0.0.0 14ef16fec4.47757e9455.com
-0.0.0.0 152a3793ce.9e031f589f.com
 0.0.0.0 159e568323.7f777a77a6.com
 0.0.0.0 15cl6r.nf9gb6cfg4f5wy5vo.cfd
 0.0.0.0 15f3ecdff9.21c69b70bc.com
@@ -142,9 +140,9 @@
 0.0.0.0 1a6a20f64d.6f48d808f9.com
 0.0.0.0 1a9cb1c203.7d7a497317.com
 0.0.0.0 1aa3f7c8a4.74cc9179e1.com
+0.0.0.0 1ad397fd59.10b68222ab.com
 0.0.0.0 1ad5c21191.8c56c86ead.com
 0.0.0.0 1b.ej5lycf66bpn68v.cyou
-0.0.0.0 1b055640f0.9ab8ff816c.com
 0.0.0.0 1b1626eb9f.b0e81fb2f1.com
 0.0.0.0 1b1cac0e0b.cea95c1acd.com
 0.0.0.0 1b21fe4e4d.2dcc7dfe67.com
@@ -168,6 +166,7 @@
 0.0.0.0 1dd9748d5b.7302dedd02.com
 0.0.0.0 1e88ea0e55.540484935e.com
 0.0.0.0 1e8c293107.cf20334dc1.com
+0.0.0.0 1eca9d5aef.37311d8f46.com
 0.0.0.0 1f5db3789c.5aa958db27.com
 0.0.0.0 1f753164dd.9fe32291ce.com
 0.0.0.0 1f80923c5e.934285023e.com
@@ -218,6 +217,7 @@
 0.0.0.0 204ecf5066.2dbfd83dac.com
 0.0.0.0 2055dcda4a.fd4d94c6f7.com
 0.0.0.0 20be5d130c.53ed6897af.com
+0.0.0.0 20cc829ee5.6b5a22a28f.com
 0.0.0.0 20cf12ac8e.de2bdad928.com
 0.0.0.0 20f866afaf.069667261e.com
 0.0.0.0 2155m53q.tetmpeq9tpwtlqznpxn1v9.cyou
@@ -231,6 +231,7 @@
 0.0.0.0 2320fa53c4.9bce82ca1a.com
 0.0.0.0 237563479a.7142f2be39.com
 0.0.0.0 237e0fa072.e50386fc45.com
+0.0.0.0 23e7560cb7.7d7678297c.com
 0.0.0.0 23o98.l22vkfboux47r548nm7mtjwx3w.cfd
 0.0.0.0 24.yuyjqpt7mfvtzwe5nbe5w8jozlhyo.cyou
 0.0.0.0 245ddc6fa5.0de7e3b709.com
@@ -250,7 +251,6 @@
 0.0.0.0 26f03d6af3.ad62c988a3.com
 0.0.0.0 27.p7b3f8ykff6ecm7wt1kmx6ikro4u7q.cyou
 0.0.0.0 271.j7b5e91q85i2kw7lcpjxxeoeio756.cfd
-0.0.0.0 2716de5c33.9e1b47e1b9.com
 0.0.0.0 274f265400.6dbc7ad876.com
 0.0.0.0 2761e0b4e7.847ab3dcab.com
 0.0.0.0 2780eea9da.7de1da816b.com
@@ -270,6 +270,7 @@
 0.0.0.0 29b0156692.e2d8db7931.com
 0.0.0.0 29pt.7ipjpgy1nz4bzqx4y9q4r45cz4jy.cyou
 0.0.0.0 2a6309815e.ff3e9ccfa0.com
+0.0.0.0 2ab71df24a.69bf22a94d.com
 0.0.0.0 2abfe135a9.16c1717207.com
 0.0.0.0 2b294985f3.900f3c4717.com
 0.0.0.0 2bcf8eac11.ca8ef1ccff.com
@@ -313,12 +314,14 @@
 0.0.0.0 2v247j25p15kw.wu5fyol71lmrpftq.cyou
 0.0.0.0 2v378cds.xyz
 0.0.0.0 2vfpjcpy351cwug.63xr7vjq6v9xhp.cyou
+0.0.0.0 2we.tewhwj7745futl2tele7yfqoo4.cfd
 0.0.0.0 2wygltrjq1.h79xho6zgijze24hv94.cyou
 0.0.0.0 2x.kzzubknnwbtix7g22mkewimpn6gc.cfd
 0.0.0.0 2xjilcqk42zh1f8.6wu76ymne6gxq15.cfd
 0.0.0.0 2xv87n.6ruoo1fjuizfz1xzpmu2m55g.cfd
 0.0.0.0 2ykz4plj.xyz
 0.0.0.0 3.km7ru2n2jhtfjurotvho91ulyl4gk1121v.cfd
+0.0.0.0 3.pcc52knc4pbtfl8kj8zb9z8hhyck8l9nz57.cyou
 0.0.0.0 3082420b7f.eeb201e6da.com
 0.0.0.0 30d531d490.87298ce120.com
 0.0.0.0 310d07a348.27ec4b6fcf.com
@@ -585,6 +588,7 @@
 0.0.0.0 3329496.notifysrv.com
 0.0.0.0 3329724.notifysrv.com
 0.0.0.0 3329726.notifysrv.com
+0.0.0.0 332a66da3b.18624e1f4c.com
 0.0.0.0 3334828.notify6.com
 0.0.0.0 3338444.notify6.com
 0.0.0.0 3338444.notifysrv.com
@@ -622,7 +626,6 @@
 0.0.0.0 3385991.notifysrv.com
 0.0.0.0 3386671.notify6.com
 0.0.0.0 3396611.notifysrv.com
-0.0.0.0 33bbaf45e4.f9fd639740.com
 0.0.0.0 33c72m46g9rv9v3g8t.xb16ehrpkc5pfcify6hqx.cyou
 0.0.0.0 33dd9e9342.84e867f7b4.com
 0.0.0.0 33e575cb57.a02e31b105.com
@@ -709,6 +712,7 @@
 0.0.0.0 3505983.notifysrv.com
 0.0.0.0 3506005.notify6.com
 0.0.0.0 3508759.notifysrv.com
+0.0.0.0 3508819.notifysrv.com
 0.0.0.0 3512011.notifysrv.com
 0.0.0.0 3512423.notifysrv.com
 0.0.0.0 3512929.notifysrv.com
@@ -790,7 +794,6 @@
 0.0.0.0 3599613.notifysrv.com
 0.0.0.0 3599727.notify6.com
 0.0.0.0 35a92e241c.30ea3091fb.com
-0.0.0.0 35b51a2474.5ac36d146b.com
 0.0.0.0 35c785e0ba.db41cbaf55.com
 0.0.0.0 35ee2ca7d5.92a98a2163.com
 0.0.0.0 35o6rrgk3qv4595jk6.lzvvj93zr2u1if9y4ynwy.cyou
@@ -994,11 +997,9 @@
 0.0.0.0 3a95bf00f8.b7ec509038.com
 0.0.0.0 3ab82e3904.32afe01b57.com
 0.0.0.0 3ac052f536.c7ea335d53.com
-0.0.0.0 3b096653ab.e3ba2130e2.com
 0.0.0.0 3b30612d89.a910d264c4.com
 0.0.0.0 3b70c351db.d487fdd2a5.com
 0.0.0.0 3b7a13d3ad.c8070ff8de.com
-0.0.0.0 3b8b82116d.12090cd892.com
 0.0.0.0 3b9b1c8c35.420cf751fb.com
 0.0.0.0 3b9c6cb95c.36a7b00c00.com
 0.0.0.0 3bc2.icrnhv2r4wcu4ult4t9pt2bb43n6j.cyou
@@ -1013,6 +1014,7 @@
 0.0.0.0 3cvwj7t.7oghv2hogb283eu1gzqp7bzt7j.cyou
 0.0.0.0 3d2745ed03.3d1748faa0.com
 0.0.0.0 3d384adfa5.2fff70a932.com
+0.0.0.0 3d4c1bb9c7.d9ef0f4b2d.com
 0.0.0.0 3d57733bae.e7399e9486.com
 0.0.0.0 3d7e6537d9.e2f41760b0.com
 0.0.0.0 3da400e3ed.1f2c6ca393.com
@@ -1058,6 +1060,7 @@
 0.0.0.0 4.7tg1vx2gobjurl9jpn9yb.cyou
 0.0.0.0 4.9kcut8werch6hbker1yub.cfd
 0.0.0.0 4.9orrhu9wxt9qv3fie5txy.cyou
+0.0.0.0 4.br2fyfg7lzg6i6.cfd
 0.0.0.0 4.cj9wycx5gc5ztr.cfd
 0.0.0.0 4.e3p4txk8xk2gi5.cyou
 0.0.0.0 4.euwkfqqzxclenj.cyou
@@ -1065,8 +1068,10 @@
 0.0.0.0 4.gukj8k9h8oxi44c.cyou
 0.0.0.0 4.kbghzv63rtjnzx3m.cyou
 0.0.0.0 4.luue6en2mkihm6zk.cyou
+0.0.0.0 4.n2hxijmkv1emmxzc.cyou
 0.0.0.0 4.n8mqz1u273he3piu.cyou
 0.0.0.0 4.notify.bizonads-ssp.com
+0.0.0.0 4.vvzz558jgi9m9pelyo.cyou
 0.0.0.0 4.xipgfr3juc49mcipo7r.cfd
 0.0.0.0 4.ycbl5btx8q1whvkgvhr.cyou
 0.0.0.0 4003022.notify6.com
@@ -1078,6 +1083,7 @@
 0.0.0.0 4022504.notify6.com
 0.0.0.0 4031266.notify6.com
 0.0.0.0 4035148.notify6.com
+0.0.0.0 4035234.notify6.com
 0.0.0.0 4035244.notify6.com
 0.0.0.0 4037374.notify6.com
 0.0.0.0 4037382.notify6.com
@@ -1182,6 +1188,7 @@
 0.0.0.0 4349528.notify6.com
 0.0.0.0 435a6bb783.9dd7d84e00.com
 0.0.0.0 4367658.notify6.com
+0.0.0.0 43a1d1a641.a60ccc1cff.com
 0.0.0.0 43cded0949.4e35c093c9.com
 0.0.0.0 43e5ce970c.7f89d90c6f.com
 0.0.0.0 44.5vj6mblyle2um1n1hu6.cfd
@@ -1280,10 +1287,10 @@
 0.0.0.0 496195862b.02e8dff099.com
 0.0.0.0 4983200.notify6.com
 0.0.0.0 4983282.notify6.com
-0.0.0.0 4985b00bd0.066b7e895c.com
 0.0.0.0 49c8a51182.04917011a8.com
 0.0.0.0 49l.orth6y5joktr5lhtygl.cfd
 0.0.0.0 4a953a3361.33fd1ab248.com
+0.0.0.0 4b12636513.603d83d07d.com
 0.0.0.0 4b6e658780.900f44159b.com
 0.0.0.0 4bced99cc1.a9242a55ba.com
 0.0.0.0 4bd36e6f9b.c6f5e532ff.com
@@ -1294,7 +1301,6 @@
 0.0.0.0 4e2c26be4a.e052b1ed6a.com
 0.0.0.0 4e459a72cc.d4bd4c34af.com
 0.0.0.0 4e4684750e.8eaec95a29.com
-0.0.0.0 4ea83ab453.dec1daff38.com
 0.0.0.0 4eafcef105.b7644e75ce.com
 0.0.0.0 4ede8ccc07.005ad66f1d.com
 0.0.0.0 4ef55c331f.6dca8ddc4d.com
@@ -1315,9 +1321,11 @@
 0.0.0.0 4nm.k1nm7c66rh4fgh.cfd
 0.0.0.0 4nn.uyy3t41kzm36j6.cyou
 0.0.0.0 4o.i9fle6ul2jmjcp29.cfd
+0.0.0.0 4p.g37c2m9erpb8lxwm.cfd
 0.0.0.0 4p.gyh4u2mzcvmij3yg.cfd
 0.0.0.0 4ql.hegp775r9qn794f.cyou
 0.0.0.0 4r78.mpptrmrlqkn2pq.cyou
+0.0.0.0 4r7w.yuippy9qfii1e8.cfd
 0.0.0.0 4tdmwljd.xyz
 0.0.0.0 4tp.xzkhpowjz7wty329.cfd
 0.0.0.0 4xh3.lhdyq.site
@@ -1376,6 +1384,7 @@
 0.0.0.0 5551554.notify6.com
 0.0.0.0 5571074.notify6.com
 0.0.0.0 559fce54c9.eafbb4f7c7.com
+0.0.0.0 559qc3ll2tl24ce.wjyt5tczgipigv.cyou
 0.0.0.0 55jyjhxq14ynp.rucbr3ftxjbczhro.cyou
 0.0.0.0 5617898.notify6.com
 0.0.0.0 5658264.notify6.com
@@ -1409,11 +1418,13 @@
 0.0.0.0 58bf902565.8e111120ff.com
 0.0.0.0 5921c7c895.a3daf46323.com
 0.0.0.0 59257fa6e8.78c51d7f21.com
+0.0.0.0 5944a79615.62f439dde7.com
 0.0.0.0 5947bd8bc0.04b9055b2a.com
 0.0.0.0 59648946b4.e108806a77.com
 0.0.0.0 596fa58bab.570dad652f.com
 0.0.0.0 59805daf1e.6d8daaf48f.com
 0.0.0.0 59872a166c.a27bdc3357.com
+0.0.0.0 598e2bfd2c.f547a264bd.com
 0.0.0.0 59e6d2b66d.d1e65c72ee.com
 0.0.0.0 59f692e02d.a929b2a873.com
 0.0.0.0 5a0dfab3df.1fd27fc99f.com
@@ -1421,6 +1432,7 @@
 0.0.0.0 5a2f4c6cfb.53c85c64d7.com
 0.0.0.0 5a5b6c2bc2.77f7d25975.com
 0.0.0.0 5ae6f079d4.34b1c2d6f9.com
+0.0.0.0 5b.hqqkrho6nz7q6be2vh5u2.cfd
 0.0.0.0 5b2a270f9e.94bd38d16d.com
 0.0.0.0 5b73b91489.1b3472f772.com
 0.0.0.0 5b7c3ce7ba.f51f0dff5c.com
@@ -1512,6 +1524,7 @@
 0.0.0.0 64c32c9616.49a15e8b76.com
 0.0.0.0 64ce29fa5d.83933bb4b2.com
 0.0.0.0 64f14dbf1b.8dc714cafe.com
+0.0.0.0 64ryzzjqz74ztpu5z29tgg.bieq859jrcciyl8.cfd
 0.0.0.0 65097870f6.6328f5f69d.com
 0.0.0.0 656zfyg3qg6372curvq8.fhbukww9wotn51x51.cyou
 0.0.0.0 65a86a933f.2601e2d1ea.com
@@ -1567,10 +1580,10 @@
 0.0.0.0 6f5yr4y8mp.f2rt41bh4gnxtiqeytygt.cyou
 0.0.0.0 6fa14d5b18.b73f89c4ab.com
 0.0.0.0 6fb7f2651f.ac359edaf2.com
-0.0.0.0 6fbdc9457f.197c4632ea.com
 0.0.0.0 6fliiiw.k2ifzh3j73x238n1vneitmxm.cfd
 0.0.0.0 6g0sggey.xyz
 0.0.0.0 6g8q73f.g8f4zc4jqfitu4uzib8vbrtzh.cyou
+0.0.0.0 6g9oye5re.6w85rh77c39hnr3woelk2gf.cfd
 0.0.0.0 6gtobqbg3ng2oym.i5uhx9464wi8epyfp.cfd
 0.0.0.0 6gxvxg.f66kb169q66x7xqkl6y26ycnug.cyou
 0.0.0.0 6gyo6oz.mj6cio3zwtovi4jkjhx4fp8o4.cyou
@@ -1584,6 +1597,7 @@
 0.0.0.0 6ihxf34nnqw2cc.52gj1bci36yw83ibhu.cyou
 0.0.0.0 6iqi2up2vcf69.5zhm3ynnom28r6n93qn.cyou
 0.0.0.0 6jm3ujowjxpg63hx.7lp3hrzqwzryni94.cyou
+0.0.0.0 6jnp2j7o667cmjbx2.6rt8rx5jkthofxb.cfd
 0.0.0.0 6k2yw85g9cpf.rlexjviqhpwvfjl4hwnf7.cyou
 0.0.0.0 6k8h.tyfyemjyihfgomrl5i9pz8ekih1iw.cyou
 0.0.0.0 6l1urunxgil3lr94u.py2byffhzgvttjmx.cyou
@@ -1595,11 +1609,13 @@
 0.0.0.0 6p7.gy2ur1wmquh2cinw914xbwvi119714m.cyou
 0.0.0.0 6pcyiogp.9n4r1vb2xoqgm5j99ui5l3xori.cyou
 0.0.0.0 6qx7hmkp7l.cgkz1muftqyj3jh854cmc2c8.cyou
+0.0.0.0 6roeb66ip2315v2ze.1gupi132nhmon7vwz.cfd
 0.0.0.0 6ru92m5g.xyz
 0.0.0.0 6u3ltk36xi.95tfxmtiijq5hh97ubrkbo4t7.cfd
 0.0.0.0 6wb64.z989qkwjq2r12qwyc76bbx7yp5k7cp.cfd
 0.0.0.0 6who4to62x56k6.w16flzftb66fmilzr1y7b.cyou
 0.0.0.0 6xmgu8ocyqj9ujfv8vbqv.y6c6518mol6ye73.cyou
+0.0.0.0 6z1qeb3o598p93qt21w5q.pzpnxtmh1rvb944.cyou
 0.0.0.0 6z6a2i0u.xyz
 0.0.0.0 7.333pzfiqk2tm5k7pvr.cfd
 0.0.0.0 7.5ll4tm85g9f23cqmfv.cyou
@@ -1608,6 +1624,7 @@
 0.0.0.0 7.ltp96v3f1o77fn.cfd
 0.0.0.0 7.lueb6cprrr2q5v.cfd
 0.0.0.0 7.pohmg9cfe3yier7.cyou
+0.0.0.0 7.qub3xigot68lt9l.cfd
 0.0.0.0 7.r2fztxc8roqq292.cyou
 0.0.0.0 7.wveylhgybnc2679f.cyou
 0.0.0.0 7.ybjje1965kf5nxzbg.cyou
@@ -1615,6 +1632,7 @@
 0.0.0.0 7078218aaa.35f95a147d.com
 0.0.0.0 7084c5468f.d595452bdd.com
 0.0.0.0 708ec1c33c.b4a03471a7.com
+0.0.0.0 71.48ii3ig63puv3plz.cfd
 0.0.0.0 71466a5633.5cd9ca94fb.com
 0.0.0.0 715638a029.80ca7b5642.com
 0.0.0.0 715e140fc1.0334759680.com
@@ -1625,6 +1643,7 @@
 0.0.0.0 729.hewx57uke753uc2k.cyou
 0.0.0.0 72f9a81c0c.3768f88292.com
 0.0.0.0 72qj.q9v729ph1rytx3i.cyou
+0.0.0.0 73.4f7xvz4y3kqe6y599.cfd
 0.0.0.0 7301711620.8f0fc8c940.com
 0.0.0.0 737d5238dc.680e6a23f1.com
 0.0.0.0 738qf.wzzo4w1v62qlr2.cfd
@@ -1633,6 +1652,7 @@
 0.0.0.0 743f.whypjpt2p4p9gc7.cyou
 0.0.0.0 747.95g9qp282fj9bxrp.cfd
 0.0.0.0 7492d39127.1857db6b77.com
+0.0.0.0 74a45af061.73a626f3d3.com
 0.0.0.0 74fec94725.ad2f8c6f8e.com
 0.0.0.0 75.5ijle4zi4nhcybq5o.cyou
 0.0.0.0 75.unuqq49vqhwrvjxx9.cfd
@@ -1694,8 +1714,8 @@
 0.0.0.0 7e7cc674a2.befd86368b.com
 0.0.0.0 7e82112292.dbff6f4e78.com
 0.0.0.0 7e84947a87.a07ccac956.com
-0.0.0.0 7e9b8519af.1fd9bb65c7.com
 0.0.0.0 7ed45dd3f7.37df14908d.com
+0.0.0.0 7efu11tjexb.zt695womljuvuzthzn5qtbqvu3gt.cfd
 0.0.0.0 7et2uh13rkhp.t27oue73cl7lt7k7pi46ck12w54.cyou
 0.0.0.0 7f55a5b997.12a2101ae7.com
 0.0.0.0 7f92eebe20.d580eca1d1.com
@@ -1708,6 +1728,7 @@
 0.0.0.0 7imgl76f9cgpbgnh7ik.fxc5fklv2b43juz3hr35h.cyou
 0.0.0.0 7joejgzrw.rl4bnl49m3ky7qhgtyyl8lju9r1om9w.cfd
 0.0.0.0 7q.j68l67f4yknn1t.cyou
+0.0.0.0 7r.7zew4rv5fvpp4f.cfd
 0.0.0.0 7r2f.ku7dnq.site
 0.0.0.0 7soyhrnb.xyz
 0.0.0.0 7sz0wdk7.xyz
@@ -1767,7 +1788,6 @@
 0.0.0.0 8944ubqk.pzyhj9e1p8mvz22cytih.cyou
 0.0.0.0 896cf3d1ed.e336cd5f3c.com
 0.0.0.0 89846480d6.ef678f2a59.com
-0.0.0.0 89ec4d544c.2f6dc696ee.com
 0.0.0.0 89oh4zt.8ei1bk1ctbuu7j8cm8pr8.cyou
 0.0.0.0 89rytih429tm86.h7kbrgre4biv54.cfd
 0.0.0.0 8a54c826fe.660d588959.com
@@ -1791,6 +1811,7 @@
 0.0.0.0 8edfd4042b.99fb9570e4.com
 0.0.0.0 8enr.29ilxt25vjwn6p4h1.cyou
 0.0.0.0 8f44d514e8.762dd8340d.com
+0.0.0.0 8fa5fd9614.c37bda5826.com
 0.0.0.0 8ff7b25bf4.4920b177cb.com
 0.0.0.0 8h56vxbj.e1t1r6ku3obq3p.cyou
 0.0.0.0 8hl.rxi4wbeji79uwv44vqi.cyou
@@ -1805,6 +1826,7 @@
 0.0.0.0 8m9.8xb3njrjigxhge9q9mp2.cfd
 0.0.0.0 8mp.2vlg1rg5fjyuycrm674b.cyou
 0.0.0.0 8mv.jf7y5erhc86g62ozvlbj.cyou
+0.0.0.0 8nbp.1rprtcftjvhb8oo3gf7.cyou
 0.0.0.0 8nez1htme.2zllggttjyyx7y.cyou
 0.0.0.0 8nqp2.ur5tyhny69q53nntcz.cyou
 0.0.0.0 8ov48h83.tbmj7q95mbrw5ctv.cfd
@@ -1829,6 +1851,7 @@
 0.0.0.0 9.htl6hgbj3k4zbq9p4q7pcfffh4bf8.cfd
 0.0.0.0 9.y6ij11oqkbvh2rey3wpvwvcwczfin8rb2.cfd
 0.0.0.0 90390e7e02.02e4a0ea60.com
+0.0.0.0 90448d4a88.0e481d7ced.com
 0.0.0.0 905127b34f.b40d52efb7.com
 0.0.0.0 9076af191f.08e4efb6b8.com
 0.0.0.0 90c3a15760.b90ff16eb6.com
@@ -1867,6 +1890,7 @@
 0.0.0.0 963a45e65f.7d909fb540.com
 0.0.0.0 965cea7402.00a39e6dfd.com
 0.0.0.0 96f31a396f.d29776df3a.com
+0.0.0.0 96uey9opqeyi8.9veh1n9iv2yzyuof18vjkoj.cfd
 0.0.0.0 97493ui6.zv5q79v7c599613bb4xgou2ol983.cyou
 0.0.0.0 97f14f526b.6ad4e650c2.com
 0.0.0.0 97gglrj.5grcwkqytkrkyqzfj6p51jhrktgpt.cyou
@@ -1895,7 +1919,6 @@
 0.0.0.0 9c76789bc0.e56f75c63c.com
 0.0.0.0 9c8df2f37d.2f44166f35.com
 0.0.0.0 9c998d0309.26a840907b.com
-0.0.0.0 9cf7c25458.b8bd2d84d4.com
 0.0.0.0 9czo.r9bq56pjzgq7oql1ofkp8owtl.cfd
 0.0.0.0 9d2cfa4318.9d5d98b241.com
 0.0.0.0 9d3ea2dbe2.5d1c052a11.com
@@ -1904,6 +1927,7 @@
 0.0.0.0 9e4afffb45.f89c071ed0.com
 0.0.0.0 9e56cf205d.3a3df91b05.com
 0.0.0.0 9e9a7d340e.1c53c42275.com
+0.0.0.0 9eqrt9m.o4ow98cbhnn3m2lgrxq1i9.cyou
 0.0.0.0 9f1bd4e06f.6b8051dfcc.com
 0.0.0.0 9f3.fiqolvmbw4y5ve7itmp4gz7qmf.cyou
 0.0.0.0 9f3f0241c6.812f3647c3.com
@@ -1943,6 +1967,7 @@
 0.0.0.0 a.6hd49jng.com
 0.0.0.0 a.abolt.xyz
 0.0.0.0 a.abront.xyz
+0.0.0.0 a.adreload.net
 0.0.0.0 a.adsession.com
 0.0.0.0 a.advantageclicks.net
 0.0.0.0 a.advertrek.com
@@ -2075,6 +2100,7 @@
 0.0.0.0 a.keoto.xyz
 0.0.0.0 a.kerot.xyz
 0.0.0.0 a.ketar.xyz
+0.0.0.0 a.klico.biz
 0.0.0.0 a.klico.link
 0.0.0.0 a.letsjerk.tv
 0.0.0.0 a.likestar.cc
@@ -2099,6 +2125,7 @@
 0.0.0.0 a.r8lnet.com
 0.0.0.0 a.rb-ya.ru
 0.0.0.0 a.redd.porn
+0.0.0.0 a.resr.ru
 0.0.0.0 a.rocoads.net
 0.0.0.0 a.rule34.porn
 0.0.0.0 a.rw10srv.com
@@ -2127,6 +2154,7 @@
 0.0.0.0 a011c1f8f2.dcff90fa75.com
 0.0.0.0 a05fda840b.cd6b9b5aa4.com
 0.0.0.0 a0de95822c.856d79ad49.com
+0.0.0.0 a0xr1e2r.xyz
 0.0.0.0 a18c747252.79d55a202e.com
 0.0.0.0 a1c83d9803.f1ce24f962.com
 0.0.0.0 a1db6a0384.c63b91ca50.com
@@ -2194,7 +2222,6 @@
 0.0.0.0 ab.rule34.porn
 0.0.0.0 ab.thepornstar.com
 0.0.0.0 ab0289e848.16ca8cd3e5.com
-0.0.0.0 ab208fce17.13b1e60d7e.com
 0.0.0.0 ab427mcx.xyz
 0.0.0.0 abc.cda-hd.co
 0.0.0.0 abc.notifysrv.com
@@ -2209,7 +2236,6 @@
 0.0.0.0 accounting.notifysrv.com
 0.0.0.0 accounts.goasrv.com
 0.0.0.0 acdbc409c2.30c774812d.com
-0.0.0.0 acf60dec54.f435ee855c.com
 0.0.0.0 ad-api.mannixmarketing.com
 0.0.0.0 ad-serving.iocreate.cloud
 0.0.0.0 ad.choicy.org
@@ -2217,8 +2243,6 @@
 0.0.0.0 ad.santa.lv
 0.0.0.0 ad.srvupads.com
 0.0.0.0 ad2.freeasianmovies.cam
-0.0.0.0 ad7.cuteasianvideos.store
-0.0.0.0 ad8.hottestasians.pics
 0.0.0.0 ad81b5514f.91b20f7c8f.com
 0.0.0.0 ad8fcd6370.029d52f978.com
 0.0.0.0 ada8b397b6.f586988d17.com
@@ -2231,7 +2255,6 @@
 0.0.0.0 adconsole.kozoom.com
 0.0.0.0 adconsole.lot-tissimo.com
 0.0.0.0 adconsole.proxibid.com
-0.0.0.0 adconsole.sniffies.com
 0.0.0.0 adconsole.the-saleroom.com
 0.0.0.0 addin1.name
 0.0.0.0 addurance-delivery.reviveservers.com
@@ -2337,7 +2360,6 @@
 0.0.0.0 af.orrislieus.cyou
 0.0.0.0 af3f6cf803.3a2ffd59df.com
 0.0.0.0 af45486d80.d9567f4666.com
-0.0.0.0 affiliate.journeyjp.live
 0.0.0.0 ag.yekantv.com
 0.0.0.0 ah.garotedsemilog.cyou
 0.0.0.0 ai.tighterskyfte.cyou
@@ -2349,7 +2371,6 @@
 0.0.0.0 ajz2kq4y.xyz
 0.0.0.0 ak-tracker.com
 0.0.0.0 ak.wabsteruncrude.qpon
-0.0.0.0 akarakas.com
 0.0.0.0 akcdn.nativeadsfeed.com
 0.0.0.0 akxml.nativeadsfeed.com
 0.0.0.0 albatros.teamground.fr
@@ -2373,6 +2394,7 @@
 0.0.0.0 amphibian.tboa.club
 0.0.0.0 amplify.madison365.com
 0.0.0.0 ams.lustytube.net
+0.0.0.0 an.brahmsswarm.cfd
 0.0.0.0 anaconda.venturearc.io
 0.0.0.0 anaconda.webitizeicts.com
 0.0.0.0 anaconda.zephyrus.gg
@@ -2394,7 +2416,6 @@
 0.0.0.0 anteater.ttbwsd.com
 0.0.0.0 anteater.webitize.com
 0.0.0.0 antelope.hoap.dev
-0.0.0.0 antelope.johndbeatty.com
 0.0.0.0 antelope.journeyofanurse.com
 0.0.0.0 antelope.targetinternet.com
 0.0.0.0 antelope.u3a.com.au
@@ -2493,6 +2514,7 @@
 0.0.0.0 as.lencdn.com
 0.0.0.0 as.lenkino.adult
 0.0.0.0 as.pomcdn.com
+0.0.0.0 as.thoroughbreddailynews.com
 0.0.0.0 as5.tubesexcity.com
 0.0.0.0 asa.adulttubez.net
 0.0.0.0 asb.notifysrv.com
@@ -2556,6 +2578,7 @@
 0.0.0.0 ayoberpedia.go-static.info
 0.0.0.0 az6a8nmuz5vbrgd2.exasrv.com
 0.0.0.0 azlej8cdm.pragmaticwebsecurity.com
+0.0.0.0 b.22tcezip7yvkj5i3h7nw.cfd
 0.0.0.0 b.2qbjvejwz7gpuzyhlz7h.cfd
 0.0.0.0 b.72ckgctit6mngwqbbo2ln.cyou
 0.0.0.0 b.comihon.com
@@ -2609,6 +2632,7 @@
 0.0.0.0 b489dfc660.b681514051.com
 0.0.0.0 b4f0e6deb2.3d81a14f6e.com
 0.0.0.0 b5191b4a15.02e8b93f0e.com
+0.0.0.0 b53yxr.oph1y9nvizeucbw.cfd
 0.0.0.0 b56f5e0992.ad2391c451.com
 0.0.0.0 b61d99a212.4cf2957bbe.com
 0.0.0.0 b65773cc58.7abb9702c4.com
@@ -2777,6 +2801,7 @@
 0.0.0.0 bf7a65c961.3632ca5b41.com
 0.0.0.0 bf7e9baa53.bf002bbbbb.com
 0.0.0.0 bfa1ecaf8e.077ef2133b.com
+0.0.0.0 bfa880f893.36756d7079.com
 0.0.0.0 bfc28053eb.71df446534.com
 0.0.0.0 bg.962x33zycgfpyk.cfd
 0.0.0.0 bh.93we1illmwwwp1.cyou
@@ -2953,6 +2978,7 @@
 0.0.0.0 bpis.goasrv.com
 0.0.0.0 bq.t27bgb379vj8nvtm.cfd
 0.0.0.0 bqc.g4yizj5tnoyn1bv.cfd
+0.0.0.0 br.e4v6hhmfjix5obzm.cfd
 0.0.0.0 br.h24.news
 0.0.0.0 br.m3fyrj9viihlbevn.cyou
 0.0.0.0 br.plushpukeka.cfd
@@ -2962,6 +2988,7 @@
 0.0.0.0 brandmovers-delivery.reviveservers.com
 0.0.0.0 brandmovers-images.reviveservers.com
 0.0.0.0 brandservices.go-static.info
+0.0.0.0 brdstsrv.d365.events
 0.0.0.0 bread.goaserv.com
 0.0.0.0 brendagc.goaserv.com
 0.0.0.0 briarcliff.goasrv.com
@@ -2985,7 +3012,6 @@
 0.0.0.0 btz.4wank.com
 0.0.0.0 bu48ms35.goasrv.com
 0.0.0.0 bu9.26qqrwuxr7zjz1k9.cyou
-0.0.0.0 bububu.anihq.cc
 0.0.0.0 buddha.go-static.info
 0.0.0.0 buddhissmansa.goaserv.com
 0.0.0.0 budgetbeautea.go-static.info
@@ -3019,6 +3045,7 @@
 0.0.0.0 bx5.tubemaximum.com
 0.0.0.0 bx76bc.5b3l8ozwtro86t.cyou
 0.0.0.0 by.addrecipes.com
+0.0.0.0 by.informingnews.com
 0.0.0.0 by4.irgbr1ie4vi3m77tx.cyou
 0.0.0.0 by7t.8c3v5rbi3iyx2qm7.cfd
 0.0.0.0 bygda.go-static.info
@@ -3049,6 +3076,7 @@
 0.0.0.0 c1d4c9c1ce.2c4b614013.com
 0.0.0.0 c1dfvpyb.xyz
 0.0.0.0 c1u.hir4povo2ez1miczl3plnrbef.cyou
+0.0.0.0 c22b.3jbexoee2j874ghlm76nme2vg.cfd
 0.0.0.0 c22x1.xcdn.ovh
 0.0.0.0 c24a85c2-a329-4784-a787-840229949a72.random.goasrv.com
 0.0.0.0 c296565d82.f32bcceea3.com
@@ -3056,6 +3084,7 @@
 0.0.0.0 c2dac81ff8.e765b97f5b.com
 0.0.0.0 c2i2zzqtke45x7.xjxqv9b67xqthko.cyou
 0.0.0.0 c2kb59yp.xyz
+0.0.0.0 c301160048.cc3ba5085a.com
 0.0.0.0 c317acaa11.28dafd89fb.com
 0.0.0.0 c31945ec5c.7550f3b810.com
 0.0.0.0 c35qvq2667pcek.whpi8vmvhpnptxx.cyou
@@ -3097,6 +3126,7 @@
 0.0.0.0 c921585948.goasrv.com
 0.0.0.0 c92a8a2de1.a0d3dd0c89.com
 0.0.0.0 c93f3f936a.b636cce57e.com
+0.0.0.0 c980b0a725.00a4722597.com
 0.0.0.0 c9ef79af7e.53f0bbe95a.com
 0.0.0.0 ca-fr.h24.news
 0.0.0.0 ca.429men.com
@@ -3223,6 +3253,7 @@
 0.0.0.0 ccf8c55f34.63794fc885.com
 0.0.0.0 ccfebb7661.38b75d2c1e.com
 0.0.0.0 cciqr.wii446mffph6bonmcw.cfd
+0.0.0.0 cckox7m1v.fj99jg7cn11be1.cyou
 0.0.0.0 ccsf.goaserv.com
 0.0.0.0 ccsq.cogninotow.site
 0.0.0.0 cd03a8c790.f247dab479.com
@@ -3502,11 +3533,13 @@
 0.0.0.0 cernamoora.goaserv.com
 0.0.0.0 ces.goaserv.com
 0.0.0.0 ces.goasrv.com
+0.0.0.0 cewvcl.qi39r2ty33pv51462.cfd
 0.0.0.0 cf-le-test.9to16.io
 0.0.0.0 cf.saas-le-test.h24.news
 0.0.0.0 cf17028b12.3e9861b542.com
 0.0.0.0 cf58f81fe4.1491527f9d.com
 0.0.0.0 cfff1708fa.286608243d.com
+0.0.0.0 cflb.x8fjjueq11tp2tooeci.cfd
 0.0.0.0 cftic.centrosdeformacion.empleo.goaserv.com
 0.0.0.0 cg.chymicfinewed.cyou
 0.0.0.0 cgel9.9n3b7jip47h296m41mx.cyou
@@ -3536,7 +3569,6 @@
 0.0.0.0 chicken.alpla.info
 0.0.0.0 chicken.clerklabs.com
 0.0.0.0 chicken.couleur.io
-0.0.0.0 chicken.p2pmarketdata.com
 0.0.0.0 chimpanzee.designerdailyreport.com
 0.0.0.0 chinchilla.68keys.io
 0.0.0.0 chinchillabv.blog97.goaserv.com
@@ -3564,6 +3596,7 @@
 0.0.0.0 churchillnv.go-static.info
 0.0.0.0 chyong27.go-static.info
 0.0.0.0 cicada.getgust.com
+0.0.0.0 cie.b4t8i4xef9y4ohzjq7it3.cfd
 0.0.0.0 cigarbarlist.gourmet.goaserv.com
 0.0.0.0 cimcimeblog.go-static.info
 0.0.0.0 cipb5.5vgleumy1uwir4qy5wk.cyou
@@ -3588,6 +3621,7 @@
 0.0.0.0 claris.goasrv.com
 0.0.0.0 clean-master-cleaner.tr.go-static.info
 0.0.0.0 click-dsp-east.nativeads.com
+0.0.0.0 click-dsp-west.nativeads.com
 0.0.0.0 click-dsp.branchdsp.io
 0.0.0.0 click-eu-v4.celxkpdir.com
 0.0.0.0 click-eu-v4.cldirplarimo.com
@@ -3665,7 +3699,6 @@
 0.0.0.0 click-rtb2-eu.n-data.io
 0.0.0.0 click-rtb2-eu.waardex.com
 0.0.0.0 click-rtb2-eu.webtradingspot.com
-0.0.0.0 click-rtb2-useast.adsync.global
 0.0.0.0 click-rtb2-useast.affinity.net
 0.0.0.0 click-rtb2-useast.afkwa.com
 0.0.0.0 click-rtb2-useast.africonverse.com
@@ -4067,6 +4100,7 @@
 0.0.0.0 cqf.ftrqzvz16iyr23ur7jt5kbc.cyou
 0.0.0.0 cqg7mr.9wtnrxobew17ot9jlcil.cyou
 0.0.0.0 cqiry7f3u.qh4hc1xlq9e7opc7n.cyou
+0.0.0.0 cr4pg.2h69m8gk3ig7e8ni9c7fl.cyou
 0.0.0.0 cr9y8xbt.xyz
 0.0.0.0 crab.dunkeldbutchers.co.uk
 0.0.0.0 crane.auctic.com
@@ -4133,7 +4167,6 @@
 0.0.0.0 d16a09a997.153ee57fd4.com
 0.0.0.0 d185c83791.6eba825f3a.com
 0.0.0.0 d1ef48456d.64ce7c22c5.com
-0.0.0.0 d1f157f959.2217ce7adf.com
 0.0.0.0 d324acf357.c6f63c450a.com
 0.0.0.0 d34cda4b3f.6c1afc5b6b.com
 0.0.0.0 d38a3b554c.34b8e42f54.com
@@ -4244,6 +4277,7 @@
 0.0.0.0 de.notify6.com
 0.0.0.0 de8bd72412.3cedc8df37.com
 0.0.0.0 dead.azigihome.casa
+0.0.0.0 deadcheck-wc-3330daef7440.blog.go-static.info
 0.0.0.0 deadcheck-wc-ff4569cebb86.goasrv.com
 0.0.0.0 deathcaverna.goaserv.com
 0.0.0.0 deathlikecoast22.goaserv.com
@@ -4281,6 +4315,7 @@
 0.0.0.0 dff4adcb3a.65a16dd098.com
 0.0.0.0 dfo-mpo.go-static.info
 0.0.0.0 dh.sewarsremeets.cfd
+0.0.0.0 di.deltoidbuffer.cfd
 0.0.0.0 diak-kuraev.goasrv.com
 0.0.0.0 dialin.goaserv.com
 0.0.0.0 dialogo.go-static.info
@@ -4318,6 +4353,7 @@
 0.0.0.0 dmulms1.goaserv.com
 0.0.0.0 dmusic.goaserv.com
 0.0.0.0 dnsbl.test.g2.gsrv.dev
+0.0.0.0 dnsbl.test.www.brief-kitchen.com
 0.0.0.0 dntcl.qualaroo.com
 0.0.0.0 docker.stat.goaserv.com
 0.0.0.0 docscan.pfloans.go-static.info
@@ -4467,7 +4503,6 @@
 0.0.0.0 e3olg3z5wvz8m73qj3rw.5ktg114unuupk8xin.cyou
 0.0.0.0 e400d5270d.d58bdec688.com
 0.0.0.0 e4455e926e.8a6cc3f77f.com
-0.0.0.0 e45012be3a.bdbbdd2417.com
 0.0.0.0 e490586134.050393f4ec.com
 0.0.0.0 e4ebq63oqrk7uq1rfy.9hn5lvc5m33hfiqy8mo.cfd
 0.0.0.0 e51b914979.4a06d6ab85.com
@@ -4481,6 +4516,7 @@
 0.0.0.0 e6b80b782b.d5c1b32380.com
 0.0.0.0 e6cf60d8c3.bb88480f1d.com
 0.0.0.0 e6e2e579ce.9c8c9909e1.com
+0.0.0.0 e6w5junu3251w2r5.gohyio4jl4cf3p7loool1f.cyou
 0.0.0.0 e709b26fc0.f9abdf7da0.com
 0.0.0.0 e70cf1a72d.5c0ddac6e3.com
 0.0.0.0 e8.xu95z5e87w5vl4vtozhervozqfbe3qj2v8b7.cyou
@@ -4490,7 +4526,6 @@
 0.0.0.0 e84fl29jrmg38.xn9qob2pmzhcnrouylwe4b8q7.cyou
 0.0.0.0 e89348ozhucyjfxwgiffpqfk.r5htv1lygz5crk.cyou
 0.0.0.0 e8936cae54.1233130091.com
-0.0.0.0 e8d8869195.dbb6251066.com
 0.0.0.0 e903e79e51.5c384e999a.com
 0.0.0.0 e91a3a5039.0737ebd153.com
 0.0.0.0 e958ox3l.cyqqqit56lhmtj1whgmfvpz8f7qz9i.cfd
@@ -4524,6 +4559,7 @@
 0.0.0.0 ebd.cda-hd.co
 0.0.0.0 ebe.goaserv.com
 0.0.0.0 ebed4abbf3.7b47a1c321.com
+0.0.0.0 ebgy95qi6o.ik21tzubppt1q15gcnhyw.cfd
 0.0.0.0 ebs.goasrv.com
 0.0.0.0 ebvu.ywcbkw6wxtg6o8tlhbzlkbxnzy3.cfd
 0.0.0.0 ec.go-static.info
@@ -4578,9 +4614,11 @@
 0.0.0.0 ef03b5101b.f2a31b0912.com
 0.0.0.0 ef218471b4.475d3ea23c.com
 0.0.0.0 ef74b7d880.f270fefbd3.com
+0.0.0.0 ef7ab6a38f.b68e278286.com
 0.0.0.0 ef88191eb1.14d6b84a5f.com
 0.0.0.0 ef9537a05e.e958252147.com
 0.0.0.0 efb2339d3a.0dc4e2d682.com
+0.0.0.0 efcb86a48f.dbf8679aed.com
 0.0.0.0 efeitophotoshop.go-static.info
 0.0.0.0 eflportal.goaserv.com
 0.0.0.0 eflyer.go-static.info
@@ -4614,6 +4652,7 @@
 0.0.0.0 ekhu5mutizy8.nhgnwknoi4r1tmburi5bk.cyou
 0.0.0.0 ekinciotomotiv38.goaserv.com
 0.0.0.0 ekp.goaserv.com
+0.0.0.0 el.3zejeiumv6py5ru6fujkcjpfrep8g9e.cfd
 0.0.0.0 elal.goasrv.com
 0.0.0.0 elauladejanire.go-static.info
 0.0.0.0 elb.cryptohosting.euolx.pl-pay.surf4623404.notify6.com
@@ -4708,6 +4747,7 @@
 0.0.0.0 equity-dev.hubhubhub.name
 0.0.0.0 er.talkfulscripts.click
 0.0.0.0 eragon.goasrv.com
+0.0.0.0 erc1ifcb2jbp4g39.yi8hcxkw1f5uej1ttl.cfd
 0.0.0.0 ercim-news.go-static.info
 0.0.0.0 ercolanorgoglio.goaserv.com
 0.0.0.0 erdagotomotiv.go-static.info
@@ -4765,6 +4805,7 @@
 0.0.0.0 ew.avinemazut.cyou
 0.0.0.0 ew.colimaunmoral.cyou
 0.0.0.0 ew42.goasrv.com
+0.0.0.0 ewihelikq15rx155.5euzmnpo3yxuyzorg6m.cyou
 0.0.0.0 ewinlry.goaserv.com
 0.0.0.0 ewrerwe.s3m4m.lol
 0.0.0.0 ex.parmaktoddler.qpon
@@ -4825,9 +4866,9 @@
 0.0.0.0 f.w9xk4k784wbu44qo.cyou
 0.0.0.0 f.wjzwmo6454hk8qig.cyou
 0.0.0.0 f.yqjlg14t74pu2ntue.cyou
+0.0.0.0 f.zef43fq9tbnqurqjy.cyou
 0.0.0.0 f.zxn3766g7m3tbjlx7.cyou
 0.0.0.0 f064f4cd87.51f0f9be28.com
-0.0.0.0 f0e3622a7e.7fae5b3e9c.com
 0.0.0.0 f101.go-static.info
 0.0.0.0 f12a221a9b.349329f8bd.com
 0.0.0.0 f136111cce.42c978b2c6.com
@@ -4856,6 +4897,8 @@
 0.0.0.0 f46563a525.5bd3cec305.com
 0.0.0.0 f466d57b45.1154036d79.com
 0.0.0.0 f47c6d911d.70c3a9b44e.com
+0.0.0.0 f4ey.pp7vwme11x2t8rq.cyou
+0.0.0.0 f4pbp.2fpoklqcqw3uit.cyou
 0.0.0.0 f525e08dd8.93553ec9d6.com
 0.0.0.0 f5ab8f25fa.f0432fd3fc.com
 0.0.0.0 f5iq9.1m9unllxqggoyb.cyou
@@ -4878,16 +4921,17 @@
 0.0.0.0 f83bac9c05.c18f3ffc23.com
 0.0.0.0 f83cu.tzj1kcm1z8vg3bn.cyou
 0.0.0.0 f8444f5604.9c69fe7c20.com
-0.0.0.0 f84b63c140.dfba7a73ff.com
 0.0.0.0 f86h4.4gk37ghcl85g1pv.cfd
 0.0.0.0 f8c8e1749a.8730642073.com
 0.0.0.0 f8ghh.b26pmm66c91hbjr.cfd
+0.0.0.0 f8p8vu.rngwz7wvh56wvm.cfd
 0.0.0.0 f96296390e.553bce7071.com
 0.0.0.0 f97da2f102.6af88b680f.com
 0.0.0.0 f99bdfc4fc.64c4541a92.com
 0.0.0.0 f9e6q9.t3welpleig18rc.cfd
 0.0.0.0 f9e79f670c.000491b06a.com
 0.0.0.0 f9gw.7mv57j214eeb4ky5.cfd
+0.0.0.0 fa.relaxesbalsa.cyou
 0.0.0.0 fa380af419.f9f721c0ee.com
 0.0.0.0 fa618f17f4.f3e1df5eea.com
 0.0.0.0 fabd274910.7abdc2aae1.com
@@ -4903,7 +4947,6 @@
 0.0.0.0 faktor.go-static.info
 0.0.0.0 falabonito.go-static.info
 0.0.0.0 falaowanglanqiubocaiwangzhan.goasrv.com
-0.0.0.0 falcon.designed.org
 0.0.0.0 falcon.executeprogram.com
 0.0.0.0 falcon.rowanmanning.com
 0.0.0.0 familiar.lp.goaserv.com
@@ -4933,7 +4976,7 @@
 0.0.0.0 fcfa9c85a8.106778d1a7.com
 0.0.0.0 fcm5kum7vbo.2pjcu7277jkcx67orn1qqkn6kelc.cyou
 0.0.0.0 fd01ce9a02.0012e30263.com
-0.0.0.0 fd02872655.05b9daf35c.com
+0.0.0.0 fd211e700e.926aca5f98.com
 0.0.0.0 fd2bc44936.973e5a5a22.com
 0.0.0.0 fd2c05ba60.83c62d9964.com
 0.0.0.0 fd54a46330.d9d5d79842.com
@@ -5009,7 +5052,9 @@
 0.0.0.0 ffhc.goasrv.com
 0.0.0.0 ffsfred.go-static.info
 0.0.0.0 fg.hilledrechose.cfd
+0.0.0.0 fg.p6umbefr9cvmuzv2f59jhxilm2mnolrwh7t8gu.cfd
 0.0.0.0 fg1xzmyblxp96wrn1ll746.44memyyclrtiqk2rju.cyou
+0.0.0.0 fglw6lki6pkliekxp2fc.vcpi21bg6kmj3ghgkkqf.cfd
 0.0.0.0 fgosimulator.go-static.info
 0.0.0.0 fgritb.goaserv.com
 0.0.0.0 fgv159.goaserv.com
@@ -5034,6 +5079,7 @@
 0.0.0.0 filter-eu.a1.0network.com
 0.0.0.0 filter-eu.acertb.com
 0.0.0.0 filter-eu.adbite.com
+0.0.0.0 filter-eu.adconclave.com
 0.0.0.0 filter-eu.adconverge.com
 0.0.0.0 filter-eu.aderbid.co
 0.0.0.0 filter-eu.adexone.com
@@ -5064,6 +5110,7 @@
 0.0.0.0 filter-eu.advlistings.com
 0.0.0.0 filter-eu.adxcircle.com
 0.0.0.0 filter-eu.adxfactory.com
+0.0.0.0 filter-eu.adxmetric.com
 0.0.0.0 filter-eu.adxpoint.com
 0.0.0.0 filter-eu.adzestoads.xyz
 0.0.0.0 filter-eu.adzestocp.com
@@ -5230,6 +5277,7 @@
 0.0.0.0 filter.adsaay.com
 0.0.0.0 filter.adsailor.com
 0.0.0.0 filter.adscholars.com
+0.0.0.0 filter.adselect.co
 0.0.0.0 filter.adsfloow.net
 0.0.0.0 filter.adsupplyexchange.com
 0.0.0.0 filter.adtapmedia.com
@@ -5608,7 +5656,6 @@
 0.0.0.0 gambley-stable.133.242.202.198.go-static.info
 0.0.0.0 gamebebe.goaserv.com
 0.0.0.0 gamefowl.emailforward.mx
-0.0.0.0 gamefowl.karlsutt.com
 0.0.0.0 gamefowl.nonprofit.foundation
 0.0.0.0 gameground.go-static.info
 0.0.0.0 games-juniorachievement-org.s3-website-us-west-2.goasrv.com
@@ -5675,6 +5722,7 @@
 0.0.0.0 gestion.goaserv.com
 0.0.0.0 gestionacceso.goasrv.com
 0.0.0.0 gesundheit.go-static.info
+0.0.0.0 geu.8loz9kpwhhoqxyyn3f.cyou
 0.0.0.0 gf.sicesambages.cyou
 0.0.0.0 gf.xc8yfo8ll29t9l134bh.cfd
 0.0.0.0 gf3mt.okz4p1nb1lgo7ub9.cyou
@@ -5765,6 +5813,7 @@
 0.0.0.0 go.solidworks.com
 0.0.0.0 go.tbllad.com
 0.0.0.0 go.tbllem.com
+0.0.0.0 go.tbllprem.com
 0.0.0.0 go.tbllreg.com
 0.0.0.0 go.tbllrej.com
 0.0.0.0 go.tbllzon.com
@@ -5816,6 +5865,7 @@
 0.0.0.0 go2.tbllrej.com
 0.0.0.0 go2.toplineads.com
 0.0.0.0 go2.trafficbull.com
+0.0.0.0 go2.virtualrazor.com
 0.0.0.0 go9.eqoz31mx818qiil4p7tfg.cfd
 0.0.0.0 goalousius.go-static.info
 0.0.0.0 goas.mature.nl
@@ -5874,6 +5924,7 @@
 0.0.0.0 gpolicy.blog50.go-static.info
 0.0.0.0 gpt.throatbulge.com
 0.0.0.0 gpt.tubetruck.com
+0.0.0.0 gq.9vkybcq1n1bxyo2blemzki.cfd
 0.0.0.0 gq59.qkfjoik8mhrwxlxjttkl.cyou
 0.0.0.0 gqoz.fknmxv7zenzxhy4kpgqj.cyou
 0.0.0.0 gr.gunebodigger.rest
@@ -5958,6 +6009,7 @@
 0.0.0.0 gyusung.go-static.info
 0.0.0.0 gyy8jxprwfk6.ltcojebrkx4m6c.cyou
 0.0.0.0 gz.budgingtusseh.qpon
+0.0.0.0 gz.wapitismee.rest
 0.0.0.0 gzs.notifysrv.com
 0.0.0.0 gzvn3i4fq.9giu6n7klrgf7pkbg.cyou
 0.0.0.0 h.bj8r7ku483puo91obyev97xcz8mg.cyou
@@ -6043,7 +6095,6 @@
 0.0.0.0 helloworldpark.go-static.info
 0.0.0.0 hellowrd.goaserv.com
 0.0.0.0 hellyeahtitjobs.goaserv.com
-0.0.0.0 help.japandigest.info
 0.0.0.0 helpdesk.goasrv.com
 0.0.0.0 hem.goaserv.com
 0.0.0.0 hema-be-nl.goasrv.com
@@ -6185,6 +6236,7 @@
 0.0.0.0 hpq.thepornstar.com
 0.0.0.0 hps.pornpics.com
 0.0.0.0 hps93z2u.xyz
+0.0.0.0 hq.tanouplying.cyou
 0.0.0.0 hq691k.vom13o1kie157mc3iop98wzc2q.cyou
 0.0.0.0 hqpornpro.com
 0.0.0.0 hrbasvuru.go-static.info
@@ -6316,6 +6368,8 @@
 0.0.0.0 icon.eu.cpmndl.com
 0.0.0.0 icon.eu.eemnd.com
 0.0.0.0 icon.eu.jramnd.com
+0.0.0.0 icon.eu.jwamnd.com
+0.0.0.0 icon.eu.jwwmnd.com
 0.0.0.0 icon.eu.kyomnd.com
 0.0.0.0 icon.eu.mndsrv.com
 0.0.0.0 icon.eu.mvdomnd.com
@@ -6357,6 +6411,7 @@
 0.0.0.0 ignore.hot-bbw-tube.com
 0.0.0.0 iguana.delbaoliveira.com
 0.0.0.0 igyeqq1g5j4fey55grj.glgr7orbugl393ehlx5.cyou
+0.0.0.0 ih8kj.tocpfef798kqhlgnune5pqrvb1217gkpe.cfd
 0.0.0.0 iheofficial.go-static.info
 0.0.0.0 ihl-databases.goasrv.com
 0.0.0.0 ij43rr.8ukcoz69e5lt9yq5o5g32kcptgvlzoqe.cyou
@@ -6393,7 +6448,6 @@
 0.0.0.0 images.sacommunications.com
 0.0.0.0 images.swiss-equestrian.ch
 0.0.0.0 images.worldofshowjumping.com
-0.0.0.0 images.xtraa.org
 0.0.0.0 imagineyourepregnant.goasrv.com
 0.0.0.0 imagireshop.goasrv.com
 0.0.0.0 imago.blog.goaserv.com
@@ -6579,6 +6633,7 @@
 0.0.0.0 jj.mammatecanonic.cyou
 0.0.0.0 jkc0idkv.xyz
 0.0.0.0 jl.phylaemurinus.cyou
+0.0.0.0 jl8u2u1.9ul6q3zxiyi1et.cyou
 0.0.0.0 jlg.cqbxk55j7pxnl69c2q.cfd
 0.0.0.0 jlhs.goasrv.com
 0.0.0.0 jm6.r1ez7cr7k8eo533hub.cyou
@@ -6662,6 +6717,9 @@
 0.0.0.0 jssdk.nitydasewuxugy.com
 0.0.0.0 jssdk.panodewexyxibo.com
 0.0.0.0 jssdk.pefimatupajany.com
+0.0.0.0 jssdk.pulorahivotuto.com
+0.0.0.0 jssdk.pupibujisareni.com
+0.0.0.0 jssdk.pytabujofobubi.com
 0.0.0.0 jssdk.rokavitynagejy.com
 0.0.0.0 jssdk.runative-syndicate.com
 0.0.0.0 jssdk.sivycafybemude.com
@@ -6679,6 +6737,7 @@
 0.0.0.0 jssdk.zuzegolatehowo.com
 0.0.0.0 jt.canteenalvite.cfd
 0.0.0.0 jt.chowsesschouw.qpon
+0.0.0.0 jtk3omr3i.un5vrhwinqgl26.cyou
 0.0.0.0 jtrn.tn4xfihlp3i8r89vmr8.cyou
 0.0.0.0 jtugc2zr.pph3iku3f7injll.cyou
 0.0.0.0 ju.9xmqne726ur9fp5eqcb52.cfd
@@ -6699,6 +6758,7 @@
 0.0.0.0 jx3.freepornobook.com
 0.0.0.0 jxern.4bcebtnplcxyqu65fcz.cfd
 0.0.0.0 jxexzw.ryj696m5t9u85b8q7g.cyou
+0.0.0.0 jxgve9n2jx.prgclrwjxlx976.cyou
 0.0.0.0 jxny.bkwzt6zfx1xg9h1e85pu.cyou
 0.0.0.0 jxvwyr4l.xyz
 0.0.0.0 jzduxkeumwnrfp6x.exasrv.com
@@ -6718,11 +6778,13 @@
 0.0.0.0 k5.levit8mzhwt4yk9nbwz1bfbw8h55exl.cyou
 0.0.0.0 k5ij14j54iqlpzr.olio4n1jxvcntcw867.cyou
 0.0.0.0 k5ob0kmh.xyz
+0.0.0.0 k5z3cp5wpm.h6h9yzcu9ftohe16vcbxcpw.cfd
 0.0.0.0 k61b8v6.erjw7px373983fgovelfjpnnnu6.cfd
 0.0.0.0 k6f9acdo.xyz
 0.0.0.0 k74eiiju36go17y7y.j98bl7jrcx5pz6rxv.cfd
 0.0.0.0 k7j7kk67x5or1le286ew.7tt2bb1vz5549q.cyou
 0.0.0.0 k7yulechenghuiyuanzhuce.go-static.info
+0.0.0.0 k8vp9.kpy5j7wvcotb2cc1ljw21n44yyeuy.cyou
 0.0.0.0 k9nmr4ii6w4gm3f.bqceuxtnnzw29yygimx.cyou
 0.0.0.0 k9vh67ncf.8mp83931orgfnlfvkuumf64tl.cyou
 0.0.0.0 ka.droveil.cyou
@@ -6957,6 +7019,7 @@
 0.0.0.0 l.dailysports.fr
 0.0.0.0 l.deco.fr
 0.0.0.0 l.destimed.fr
+0.0.0.0 l.dhnet.be
 0.0.0.0 l.diapasonmag.fr
 0.0.0.0 l.directoalpaladar.com.mx
 0.0.0.0 l.diverto.tv
@@ -7457,7 +7520,6 @@
 0.0.0.0 login.adzinx.com
 0.0.0.0 login.afront.io
 0.0.0.0 login.agilitydigitalmedia.com
-0.0.0.0 login.amtechads.com
 0.0.0.0 login.app-shake.com
 0.0.0.0 login.appbroda.com
 0.0.0.0 login.applockr.com
@@ -7566,6 +7628,7 @@
 0.0.0.0 login.popviking.com
 0.0.0.0 login.pressize.com
 0.0.0.0 login.pressizeteam.com
+0.0.0.0 login.programmaticnexus.com
 0.0.0.0 login.pushub.net
 0.0.0.0 login.rankorate.com
 0.0.0.0 login.rastyclick.com
@@ -7775,11 +7838,13 @@
 0.0.0.0 max44rm.pl3432573.notify6.com
 0.0.0.0 maximumdecimus.clicknplay.to
 0.0.0.0 maybe.goaserv.com
+0.0.0.0 mb6.hfmvibqkmb5lp1.cfd
 0.0.0.0 mc.clerumzanana.rest
 0.0.0.0 mccoysoutdoor.go-static.info
 0.0.0.0 mckeesecon.goasrv.com
 0.0.0.0 mcp.exoclick.com
 0.0.0.0 mdd18ho6.xyz
+0.0.0.0 mdfo3nlo.xyz
 0.0.0.0 mdj1234.go-static.info
 0.0.0.0 mdlp.go-static.info
 0.0.0.0 me-us.secure.goasrv.com
@@ -7788,7 +7853,6 @@
 0.0.0.0 meadowlark.psynapse.no
 0.0.0.0 medfelina.goaserv.com
 0.0.0.0 media.accdn.dev
-0.0.0.0 media.animenippon.cc
 0.0.0.0 media.masque.com
 0.0.0.0 media.olmiweb.com
 0.0.0.0 media.revive-adserver.com
@@ -7976,6 +8040,7 @@
 0.0.0.0 myweb.goaserv.com
 0.0.0.0 myzuje.z2c9n81uljvxgv4l.cfd
 0.0.0.0 mz.librmakhzan.cyou
+0.0.0.0 mzz5tt.j877xwr3nl45w83n.cfd
 0.0.0.0 n.hubhubhub.name
 0.0.0.0 n.qiq84w7jfg2u8i1njgu6v36e783.cyou
 0.0.0.0 n12005d40611.go-static.info
@@ -7986,6 +8051,7 @@
 0.0.0.0 n2w6h8.k3rv9.com
 0.0.0.0 n2yju89pe.tlbkbkm2cq18lp9l1xjxe6.cyou
 0.0.0.0 n30m.byehd3.life
+0.0.0.0 n4h.ovl5wpmtgytz8qch92ilkxkektpr.cfd
 0.0.0.0 n4k7myty49.3q71nx23ewrl482z7jbnx.cfd
 0.0.0.0 n4x2yq3gxp1vqpeej.41e23q892bwpqg.cyou
 0.0.0.0 n5eburo7gn.ir8ofm5xbnwjg1ybzk76h.cyou
@@ -8049,6 +8115,7 @@
 0.0.0.0 nhac.go-static.info
 0.0.0.0 nhf1oe587v3l.w1ptgymrqpkqq1.cyou
 0.0.0.0 nhspt.faptor.com
+0.0.0.0 nhveo.7yjw42fxny442wbbnkxn5.cyou
 0.0.0.0 nhy26bhv3cj6.kj9t154bkvrhgn.cyou
 0.0.0.0 ni.h24.news
 0.0.0.0 ni.nagingembrawn.qpon
@@ -8079,6 +8146,7 @@
 0.0.0.0 nl1.seafight.go-static.info
 0.0.0.0 nl16p3kr.hl1tnvwhkho4cyoex52.cyou
 0.0.0.0 nl2.go-static.info
+0.0.0.0 nm.exhaustunspar.click
 0.0.0.0 nmai.goaserv.com
 0.0.0.0 nmail.goasrv.com
 0.0.0.0 nmb48fun.blog.go-static.info
@@ -8158,6 +8226,7 @@
 0.0.0.0 o2l8k6vpnq1xxf8kvolg.c6ynyryg999jri3q2it.cyou
 0.0.0.0 o2sn.iejs6fheq.xyz
 0.0.0.0 o368sxdu.xyz
+0.0.0.0 o3x5j6.19xzqklybcbblrq7qeync12v4fvikby9w.cyou
 0.0.0.0 o3xle.5u6lwmylofptpqofwgbu8p8kt1tp4w7ewl.cyou
 0.0.0.0 o4.2kvhrgxfor4bir5hbi2wt6qrhf2jp9e6pfcnm.cyou
 0.0.0.0 o45u8m8gh.i554zgpgl3wpwmy452ymxltyo4xb3o.cyou
@@ -8166,6 +8235,7 @@
 0.0.0.0 o59ub3.iwo7gvjic1l29j47g79j5pf7ux47nq3vr.cyou
 0.0.0.0 o5fp5cqgfg2m6u7ooeqevhok.4v9oc84lv4p8lpt.cfd
 0.0.0.0 o5jz24jq.7gfhy999j6gefoorqgkrxt8w49lizgv.cyou
+0.0.0.0 o5pqfx57vu6qg8btjjk.w5rvbgb4v5uf725pbvfj.cyou
 0.0.0.0 o6j26yqmbbpmqz42.ymimi1p3by6ny1ogpb7tjlxh.cfd
 0.0.0.0 o6wltu3huuzzi.ygftwzvjpy3576wtn731ecgc4gi.cyou
 0.0.0.0 o7hjuft89e7oruy844lxuxo.48gl5yf2jroz5lb65.cyou
@@ -8197,6 +8267,7 @@
 0.0.0.0 ogolfwen.goasrv.com
 0.0.0.0 oh-i-ah.goaserv.com
 0.0.0.0 oh.tantaracaam.qpon
+0.0.0.0 oh.visitskang.cfd
 0.0.0.0 ohl8.j2nt9i6wbey18eyrve3rmm27jx8lkr.cyou
 0.0.0.0 ohywpbwx.phot75oo1n61nv3fpln63l3g6k.cyou
 0.0.0.0 oi.429men.com
@@ -8320,6 +8391,7 @@
 0.0.0.0 p.1oqib8z2vxqmtwtczzg.cfd
 0.0.0.0 p.2u7lxnzc19kzk9jixcmf.cyou
 0.0.0.0 p.39jqf4pjf8l2yr93powx.cyou
+0.0.0.0 p.41yrolo837ewwb72un48.cfd
 0.0.0.0 p.4penpv5blklm7u5bk1m7.cyou
 0.0.0.0 p.4xicjlqo4uj9uuhm173p.cyou
 0.0.0.0 p.7keuoze7ctki63r419u4f.cyou
@@ -8532,13 +8604,14 @@
 0.0.0.0 play.rooski.net
 0.0.0.0 player.collectiveaudience.co
 0.0.0.0 player.resonance.pk
-0.0.0.0 player.urdupoint.com
 0.0.0.0 plc7owleb.tbllrej.com
+0.0.0.0 pm.danaispeos.cfd
 0.0.0.0 pmcfarsi1.go-static.info
 0.0.0.0 pmi.nxu1qz1kfov756.cfd
 0.0.0.0 pml.ewqv6zcjlnw3hw.cfd
 0.0.0.0 pn.y22erxf4rvklk4o.cfd
 0.0.0.0 pncabopulmo.go-static.info
+0.0.0.0 png.mgl4yuoj4htpkz.cfd
 0.0.0.0 pnpjceawvmeu.cdnvideo3.com
 0.0.0.0 pnq.babcoxmediainc.com
 0.0.0.0 pnw.goasrv.com
@@ -8568,7 +8641,6 @@
 0.0.0.0 portal.ac.goaserv.com
 0.0.0.0 portal.goasrv.com
 0.0.0.0 portal.h24.news
-0.0.0.0 portal.tastejapan.life
 0.0.0.0 postnl-delivery.reviveservers.com
 0.0.0.0 postnl-images.reviveservers.com
 0.0.0.0 pp.m32go1gexgg9cxxw.cyou
@@ -8722,6 +8794,7 @@
 0.0.0.0 q81il7qzbjterqz.vwx8fjh26vfntmu.cyou
 0.0.0.0 q8mxbm.loklz8wgfbtcovm75uy3bew3.cyou
 0.0.0.0 q8o8uxtv38.nhh8ue2leutpkj1hziel.cfd
+0.0.0.0 q8v9nu.bvot9hruq9h2i39gi35h35hk.cfd
 0.0.0.0 q9mjf.n39vlev579iwl9y34mi6p1gok.cyou
 0.0.0.0 q9mkt.opk62epf3c77vkcuzrxvwkqxb.cyou
 0.0.0.0 qa-metrics.aspose.com
@@ -8736,9 +8809,13 @@
 0.0.0.0 qc.pouncetdiddy.cfd
 0.0.0.0 qcmc.xklierukbx7yzbq7ev7.cfd
 0.0.0.0 qcrqq.m9p22pi97nu1kxel71.cfd
+0.0.0.0 qcukeqmfc.35oooglhfhz3ho.cyou
 0.0.0.0 qdnpv.fapnow.xxx
 0.0.0.0 qe.k5pl3cz4qub6ymv663vl3.cyou
+0.0.0.0 qe3tjljwf.94q66b463tnmqi.cfd
+0.0.0.0 qel.qpflp863bkhxfv67twvg.cfd
 0.0.0.0 qf7pnghc.94fmglu238b418z.cyou
+0.0.0.0 qfef2bzh.kn4ypy1wovr75kl.cfd
 0.0.0.0 qg.kalaemblaze.qpon
 0.0.0.0 qgn.transhero.com
 0.0.0.0 qgo3pp.5vpgg1pvvgiev3qgc5.cyou
@@ -8757,6 +8834,7 @@
 0.0.0.0 qipaishixiaobaojiantupian.go-static.info
 0.0.0.0 qipaishixiaobaojiantupian.goasrv.com
 0.0.0.0 qj.kluckerzaque.cfd
+0.0.0.0 qj.perunninon.click
 0.0.0.0 qj.statercloot.cyou
 0.0.0.0 qjh.h6gy3iw2mfz2cuv9mcxm9.cyou
 0.0.0.0 qk4tcrctw8.j1ug7kxjx8jozzo.cyou
@@ -8800,6 +8878,7 @@
 0.0.0.0 quran-sonni.go-static.info
 0.0.0.0 qutmzl.t3gvot8nxp7z3cb9vri8r.cfd
 0.0.0.0 qv.kbxukt3mmjflj7vj3t74gw73t.cyou
+0.0.0.0 qv.latenstept.cfd
 0.0.0.0 qvp41c12i4op2.mg2z5bcv3q2pik.cyou
 0.0.0.0 qwgn27.42x3177nnbzyrne5nprib.cyou
 0.0.0.0 qwo2megh2y.bj9oo31oomni2o28z.cyou
@@ -8809,6 +8888,7 @@
 0.0.0.0 qz.ascilldeflesh.shop
 0.0.0.0 qz.whatchyfares.cyou
 0.0.0.0 qz4tvlbx1qbtlv.rr1cbbr7yychgx.cyou
+0.0.0.0 r.1qb9v7nu97nq1olnk7h7i19im9frvmm3kyp.cfd
 0.0.0.0 r.biotrck.com
 0.0.0.0 r.buk5bovxwx3mjucviwifevv274k9jr.cyou
 0.0.0.0 r.flatlong.shop
@@ -8826,9 +8906,11 @@
 0.0.0.0 r.tracklume1.space
 0.0.0.0 r.tropictube.com
 0.0.0.0 r.veltrix1.space
+0.0.0.0 r.w8j3w3vz7ymbtxmgfr13lqubz6yz8nr31k.cfd
 0.0.0.0 r.wholehall.com
 0.0.0.0 r.zpnlh2qkvxzqjkln8yv1k4tq97ppozo4izi.cyou
 0.0.0.0 r2.bzl4ymobfn8j69kog835xvoq7q81olmhl8j.cyou
+0.0.0.0 r2iz8oumbi494w.rojlfbunpyet4jpfjv8348p.cfd
 0.0.0.0 r34onhix.xyz
 0.0.0.0 r4tn4nop.go-static.info
 0.0.0.0 r5ehlzwm5ltno.w5wwuzeg193x46q1b3c1zo8p.cyou
@@ -8956,6 +9038,7 @@
 0.0.0.0 ripaustryffelia.goasrv.com
 0.0.0.0 risingham.goasrv.com
 0.0.0.0 risingshadows.goaserv.com
+0.0.0.0 ritgfq8zqe7vqxw86.me3fj71i3f39b4h.cyou
 0.0.0.0 rivistacuore.goasrv.com
 0.0.0.0 rjk9vfk85efl.4cnfwgmc5eifbrnq291p.cyou
 0.0.0.0 rjle49325v7qi.v6342gycmzrxcpri1kf.cyou
@@ -9089,6 +9172,7 @@
 0.0.0.0 rtb-apac.axiombid.com
 0.0.0.0 rtb-apac.bidderads.com
 0.0.0.0 rtb-apac.bidmyqps.xyz
+0.0.0.0 rtb-apac.blastmedia.site
 0.0.0.0 rtb-apac.boffoadsapi.com
 0.0.0.0 rtb-apac.chocolateplatform.com
 0.0.0.0 rtb-apac.convergeselect.com
@@ -9151,6 +9235,7 @@
 0.0.0.0 rtb-eu-v4.bid4advertising.com
 0.0.0.0 rtb-eu-v4.bidargo.com
 0.0.0.0 rtb-eu-v4.blastmedia.site
+0.0.0.0 rtb-eu-v4.blutonic.net
 0.0.0.0 rtb-eu-v4.chocolateplatform.com
 0.0.0.0 rtb-eu-v4.clickmi.net
 0.0.0.0 rtb-eu-v4.cortexbid.com
@@ -9241,6 +9326,7 @@
 0.0.0.0 rtb-eu.appocean.media
 0.0.0.0 rtb-eu.aserve1.net
 0.0.0.0 rtb-eu.axiombid.com
+0.0.0.0 rtb-eu.bidargo.com
 0.0.0.0 rtb-eu.bidderads.com
 0.0.0.0 rtb-eu.bidmyqps.xyz
 0.0.0.0 rtb-eu.blastmedia.site
@@ -9383,6 +9469,7 @@
 0.0.0.0 rtb-useast-v4.infinity-info.com
 0.0.0.0 rtb-useast-v4.infinityexplorers.com
 0.0.0.0 rtb-useast-v4.jambojar.com
+0.0.0.0 rtb-useast-v4.kerntix.com
 0.0.0.0 rtb-useast-v4.kigoras.com
 0.0.0.0 rtb-useast-v4.kunvertads.com
 0.0.0.0 rtb-useast-v4.liftmyads.com
@@ -9429,6 +9516,7 @@
 0.0.0.0 rtb-useast-v4.wecall-server.com
 0.0.0.0 rtb-useast-v4.xmlppc.net
 0.0.0.0 rtb-useast-v4.yieldoz.com
+0.0.0.0 rtb-useast.152media.com
 0.0.0.0 rtb-useast.adapace.com
 0.0.0.0 rtb-useast.adbidglobal.com
 0.0.0.0 rtb-useast.adbite.com
@@ -9441,6 +9529,7 @@
 0.0.0.0 rtb-useast.adokutrtb.com
 0.0.0.0 rtb-useast.adoptimix.com
 0.0.0.0 rtb-useast.adora.network
+0.0.0.0 rtb-useast.adselect.co
 0.0.0.0 rtb-useast.adsfloow.net
 0.0.0.0 rtb-useast.adsolut.in
 0.0.0.0 rtb-useast.adtapmedia.com
@@ -9593,6 +9682,7 @@
 0.0.0.0 rtb-uswest-v4.pushub.net
 0.0.0.0 rtb-uswest-v4.qortex.ai
 0.0.0.0 rtb-uswest-v4.relevanceads.com
+0.0.0.0 rtb-uswest-v4.reload.ad
 0.0.0.0 rtb-uswest-v4.revbid.net
 0.0.0.0 rtb-uswest-v4.rnkclkres.com
 0.0.0.0 rtb-uswest-v4.santaads.com
@@ -9617,6 +9707,7 @@
 0.0.0.0 rtb-uswest.admidadsp.com
 0.0.0.0 rtb-uswest.admozartexchange.com
 0.0.0.0 rtb-uswest.adokutrtb.com
+0.0.0.0 rtb-uswest.adora.network
 0.0.0.0 rtb-uswest.adsimilate.com
 0.0.0.0 rtb-uswest.adsolut.in
 0.0.0.0 rtb-uswest.adventurefeeds.com
@@ -9693,6 +9784,7 @@
 0.0.0.0 rtb.clixwells.com
 0.0.0.0 rtb.eunow4u.com
 0.0.0.0 rtb.exoclick.com
+0.0.0.0 rtb.explorads.com
 0.0.0.0 rtb.gotrafficmagnetic.com
 0.0.0.0 rtb.klico.link
 0.0.0.0 rtb.nativeads.com
@@ -9739,7 +9831,6 @@
 0.0.0.0 rtb2-eu.webtradingspot.com
 0.0.0.0 rtb2-useast.adhunter.media
 0.0.0.0 rtb2-useast.adpix.online
-0.0.0.0 rtb2-useast.adsync.global
 0.0.0.0 rtb2-useast.affinity.net
 0.0.0.0 rtb2-useast.afkwa.com
 0.0.0.0 rtb2-useast.africonverse.com
@@ -9799,7 +9890,6 @@
 0.0.0.0 rtvutrecht-delivery.reviveservers.com
 0.0.0.0 rtvutrecht-static.reviveservers.com
 0.0.0.0 run.go-track.net
-0.0.0.0 ruradura.com
 0.0.0.0 russia.goaserv.com
 0.0.0.0 rutland.goaserv.com
 0.0.0.0 rv.totteryjinns.cyou
@@ -9829,6 +9919,7 @@
 0.0.0.0 s.acbsygadxq.com
 0.0.0.0 s.acyrbscgr.com
 0.0.0.0 s.adnflow.com
+0.0.0.0 s.adreload.net
 0.0.0.0 s.adsession.com
 0.0.0.0 s.advantageclicks.net
 0.0.0.0 s.advertrek.com
@@ -10552,6 +10643,7 @@
 0.0.0.0 s.zroukdhu.com
 0.0.0.0 s.zwlhvuires.com
 0.0.0.0 s.zyfhytcqui.com
+0.0.0.0 s.zzbcje.com
 0.0.0.0 s1.streaminporn.com
 0.0.0.0 s1sentablya.teenfuckhd.com
 0.0.0.0 s2.everydaygayporn.com
@@ -10703,7 +10795,6 @@
 0.0.0.0 servedby.thinkresult.in
 0.0.0.0 servedby.trackandfieldnews.com
 0.0.0.0 servedby.walaplusadserver.com
-0.0.0.0 servedby.xtraa.org
 0.0.0.0 server.ad.logic-prod.viasat.io
 0.0.0.0 server.ad.logic-test.viasat.io
 0.0.0.0 server.ad.logic.viasat.io
@@ -10813,6 +10904,7 @@
 0.0.0.0 sip2.notifysrv.com
 0.0.0.0 sis.facesittingbbw.com
 0.0.0.0 sit.notifysrv.com
+0.0.0.0 site.nudeasianpics.net
 0.0.0.0 sitemap.goaserv.com
 0.0.0.0 sitemap.goasrv.com
 0.0.0.0 sitimasfufastiess.goaserv.com
@@ -10860,7 +10952,6 @@
 0.0.0.0 snkwon.goasrv.com
 0.0.0.0 sno.goasrv.com
 0.0.0.0 snoway.goaserv.com
-0.0.0.0 soberlis.com
 0.0.0.0 sochinenie.goasrv.com
 0.0.0.0 social.agrodistribution.fr
 0.0.0.0 social.eleveur-laitier.fr
@@ -11057,6 +11148,7 @@
 0.0.0.0 static-rtb2.yeesshh.com
 0.0.0.0 static-rtb2.yieldradius.io
 0.0.0.0 static-rtb2.yumunmedia.com
+0.0.0.0 static-rtb2.z2adigital.ai
 0.0.0.0 static-rtb2demo.adkernel.com
 0.0.0.0 static-xml.vespymedia.com
 0.0.0.0 static.100conversions.com
@@ -11151,10 +11243,12 @@
 0.0.0.0 static.barcelona-backlinks.es
 0.0.0.0 static.bat-ads.com
 0.0.0.0 static.bedroom-bid.com
+0.0.0.0 static.been-bid.com
 0.0.0.0 static.begolbatan.com
 0.0.0.0 static.bid-emostbe.com
 0.0.0.0 static.bidderads.com
 0.0.0.0 static.bidmyqps.xyz
+0.0.0.0 static.bidqon.com
 0.0.0.0 static.bidspotter.co.uk
 0.0.0.0 static.biohandel.de
 0.0.0.0 static.blastmedia.site
@@ -11168,6 +11262,7 @@
 0.0.0.0 static.bucketflare.xyz
 0.0.0.0 static.cachegorilla.com
 0.0.0.0 static.ceramicartsnetwork.org
+0.0.0.0 static.cerineas.com
 0.0.0.0 static.chaoticinteractions.com
 0.0.0.0 static.clears-bid.com
 0.0.0.0 static.clickmi.net
@@ -11217,6 +11312,7 @@
 0.0.0.0 static.epeex.com
 0.0.0.0 static.epikads.com
 0.0.0.0 static.ergadx.com
+0.0.0.0 static.ertisaridiculouta.org
 0.0.0.0 static.everythingcolorado.com
 0.0.0.0 static.everythingnevada.com
 0.0.0.0 static.eximdigital.com
@@ -11290,6 +11386,7 @@
 0.0.0.0 static.kuratedigital.com
 0.0.0.0 static.landingpaged.com
 0.0.0.0 static.lawbulletin.com
+0.0.0.0 static.liftmyads.com
 0.0.0.0 static.livingmagonline.com
 0.0.0.0 static.lot-tissimo.com
 0.0.0.0 static.lowsshehasnom.org
@@ -11319,6 +11416,7 @@
 0.0.0.0 static.newchallenges-rtb.com
 0.0.0.0 static.nexrtb.com
 0.0.0.0 static.nexsouk.com
+0.0.0.0 static.nexts-bid.com
 0.0.0.0 static.night-bid.com
 0.0.0.0 static.nomandswitch.cc
 0.0.0.0 static.nonli.com
@@ -11370,6 +11468,7 @@
 0.0.0.0 static.reload.ad
 0.0.0.0 static.revantagex.com
 0.0.0.0 static.revbid.net
+0.0.0.0 static.revrtb.com
 0.0.0.0 static.rocoads.com
 0.0.0.0 static.rtbfactory.com
 0.0.0.0 static.rtbflairads.com
@@ -11400,6 +11499,7 @@
 0.0.0.0 static.smoads.com
 0.0.0.0 static.solarad.net
 0.0.0.0 static.sonicplug.com
+0.0.0.0 static.srqck1.com
 0.0.0.0 static.srvglc.com
 0.0.0.0 static.srvqk.com
 0.0.0.0 static.srvqk2.com
@@ -11430,6 +11530,7 @@
 0.0.0.0 static.trackandfieldnews.com
 0.0.0.0 static.trackifyy.com
 0.0.0.0 static.trafficbull.com
+0.0.0.0 static.trakit18.com
 0.0.0.0 static.trcklnk.com
 0.0.0.0 static.tri.media
 0.0.0.0 static.trinytymedia.com
@@ -11452,6 +11553,7 @@
 0.0.0.0 static.wawayftertheyh.org
 0.0.0.0 static.webfindi.com
 0.0.0.0 static.webmedxml.com
+0.0.0.0 static.wecall-server.com
 0.0.0.0 static.westcom.tv
 0.0.0.0 static.winkleads.com
 0.0.0.0 static.wwoz.org
@@ -11497,7 +11599,6 @@
 0.0.0.0 stmtk.goasrv.com
 0.0.0.0 stommeplaatjes.geenstijl.nl
 0.0.0.0 store.harajukustyle.live
-0.0.0.0 store.nipponmall.online
 0.0.0.0 store4porn.com
 0.0.0.0 stork.ibite.company
 0.0.0.0 stork.notlessbutbetter.com
@@ -11529,6 +11630,7 @@
 0.0.0.0 sudoku25.rumbleapp.gg
 0.0.0.0 sudoku30.rumbleapp.gg
 0.0.0.0 sudoku34.rumbleapp.gg
+0.0.0.0 sudoku35.rumbleapp.gg
 0.0.0.0 suita-kyokai.goaserv.com
 0.0.0.0 sup.srvtax.com
 0.0.0.0 super-fagboy.go-static.info
@@ -11563,6 +11665,8 @@
 0.0.0.0 sv-query.looksmart.com
 0.0.0.0 sv.grupper.go-static.info
 0.0.0.0 sv3.notifysrv.com
+0.0.0.0 svmap603.xyz
+0.0.0.0 svmftl1t.xyz
 0.0.0.0 svn.notifysrv.com
 0.0.0.0 svnjbspl.goaserv.com
 0.0.0.0 svr250.goaserv.com
@@ -11641,6 +11745,7 @@
 0.0.0.0 t.flowtrck.uno
 0.0.0.0 t.fluxmetric.website
 0.0.0.0 t.fluxtrck.site
+0.0.0.0 t.forgetrck.store
 0.0.0.0 t.gjtyhag.top
 0.0.0.0 t.gridtrck.tech
 0.0.0.0 t.javhd-trk.com
@@ -11666,6 +11771,7 @@
 0.0.0.0 t.qumj5nyyf3q6ehg.cyou
 0.0.0.0 t.rallytrck.website
 0.0.0.0 t.ranktrck.uno
+0.0.0.0 t.rgjwje5cgmqlpff.cfd
 0.0.0.0 t.risetrck.website
 0.0.0.0 t.snaptrckr.fun
 0.0.0.0 t.sptrck.com
@@ -11691,6 +11797,7 @@
 0.0.0.0 t3xip.gbj1p4hcq91l34.cfd
 0.0.0.0 t6xe9.zn5k27612f97gjm.cfd
 0.0.0.0 t6xzni.xlyobo6vhfxkzp.cfd
+0.0.0.0 t71.q7eygilxltqtk9hzq.cfd
 0.0.0.0 t83my.m6l9ih1x259pzcv.cyou
 0.0.0.0 t8i4.y6jp3thoxgz68qcu.cyou
 0.0.0.0 t8puii.5jwju4p3gpo4q9.cyou
@@ -11750,7 +11857,6 @@
 0.0.0.0 tenebraenonmoriatur.goasrv.com
 0.0.0.0 tense080227.shop
 0.0.0.0 termite.queerburners.org
-0.0.0.0 tern.daffy.org
 0.0.0.0 tern.xebel.co
 0.0.0.0 tervis.goasrv.com
 0.0.0.0 tesiri.goasrv.com
@@ -11768,6 +11874,7 @@
 0.0.0.0 textos-perfeitos.go-static.info
 0.0.0.0 tf-otomotiv.goasrv.com
 0.0.0.0 tf1xu32n.xyz
+0.0.0.0 tf8.h5mq78cmrklcrw8otwzhcj8l9if5tw154nxc.cfd
 0.0.0.0 tfzzy4objtvy6.hlzn71bh261zzgrtx8vklvgp3q.cyou
 0.0.0.0 tgp.notifysrv.com
 0.0.0.0 th.tubetruck.com
@@ -11809,7 +11916,6 @@
 0.0.0.0 tick.builtnoble.dev
 0.0.0.0 tick.sculch.app
 0.0.0.0 tick.weg.plus
-0.0.0.0 tiger.aofinance.com.au
 0.0.0.0 tiger.melissajclark.ca
 0.0.0.0 tiger080227.shop
 0.0.0.0 tigershark.hasanahmad.ca
@@ -11837,6 +11943,7 @@
 0.0.0.0 tlmsdioadia352.goasrv.com
 0.0.0.0 tlv.ui02.com
 0.0.0.0 tm.intimapangamy.qpon
+0.0.0.0 tm.wringlesaviour.click
 0.0.0.0 tmansion.tbllad.com
 0.0.0.0 tmb.state.goaserv.com
 0.0.0.0 tnportal.go-static.info
@@ -11912,8 +12019,6 @@
 0.0.0.0 tq-eu.cnsiap.online
 0.0.0.0 tq-eu.coinlionstar.info
 0.0.0.0 tq-eu.corespin-lab.online
-0.0.0.0 tq-eu.dmnlks-c.online
-0.0.0.0 tq-eu.dmnlks-d.online
 0.0.0.0 tq-eu.dorsedformed-a.online
 0.0.0.0 tq-eu.dorsedformed-b.online
 0.0.0.0 tq-eu.dorsedformed-c.online
@@ -12016,8 +12121,6 @@
 0.0.0.0 tq.cornfirdge.online
 0.0.0.0 tq.cosmoshash-base.online
 0.0.0.0 tq.cyberpull-place.online
-0.0.0.0 tq.dmnlks-c.online
-0.0.0.0 tq.dmnlks-d.online
 0.0.0.0 tq.dorsedformed-a.online
 0.0.0.0 tq.dorsedformed-b.online
 0.0.0.0 tq.dorsedformed-c.online
@@ -12262,6 +12365,7 @@
 0.0.0.0 u6eh6.c2eqhi2xgrtyubzvvpw6b4w.cfd
 0.0.0.0 u6ev4n.m43ly4u7yfq4yx1kg1tnf2.cfd
 0.0.0.0 u6v55oeowc.wqpttcwjnqqxn8tzhe.cfd
+0.0.0.0 u7b4y3n7o6.2chwnproo94hqbwzyk.cfd
 0.0.0.0 u7itz75z.izzjgbob9tpor325jgyv.cyou
 0.0.0.0 u8.xwfr7kepy8v3w2q98oixh2lxth.cfd
 0.0.0.0 ua.daito.io
@@ -12350,6 +12454,8 @@
 0.0.0.0 ups.notifysrv.com
 0.0.0.0 uptime.hubhubhub.name
 0.0.0.0 uq.rl.goaserv.com
+0.0.0.0 uq2y1h6b.h82n5lgigr437txz.cyou
+0.0.0.0 uqp7jm.o6vo4tzjly4kqjgrmx.cyou
 0.0.0.0 uqqyzmje.oy26yg62epge4hxl.cyou
 0.0.0.0 ur.gwl9bov9fn1hvpyrbio9ii.cfd
 0.0.0.0 urad.goasrv.com
@@ -12374,10 +12480,12 @@
 0.0.0.0 usinnc.goasrv.com
 0.0.0.0 uswest.datacygnal.io
 0.0.0.0 ut.fraenumchaine.cyou
+0.0.0.0 ut.quedfulanepia.rest
 0.0.0.0 ut7z5.m5imuxo841blm4oenkg1.cfd
 0.0.0.0 utuwakaede.goasrv.com
 0.0.0.0 uu24.c9utvtrg3pcpxwoee8ity.cyou
 0.0.0.0 uuk6x.33euh37v49itgkymlumm.cyou
+0.0.0.0 uuqop.139eim44b769pttyf48f.cfd
 0.0.0.0 uus.go-static.info
 0.0.0.0 uv.glauracerb.cfd
 0.0.0.0 uv.wissecatchie.qpon
@@ -12418,7 +12526,9 @@
 0.0.0.0 v6u93gblzhwkjc.jyz2kzz8otz9w381o215iv.cfd
 0.0.0.0 v6xoubbuu18r6p2xj88.85qzom7qel7uv5c6h.cyou
 0.0.0.0 v83766654.goasrv.com
+0.0.0.0 v9565z.c4bh4h9jk7vpo4crv7fyboe6h21qpq.cfd
 0.0.0.0 v96h34w.lo417jfyll1kr32enmppbolh7egj4.cyou
+0.0.0.0 v9k8cqwo86jq.r58wpz94qxgegevg9o2cm6gi.cfd
 0.0.0.0 v9x5wvg2h8gw2b.wnnzn9uvyfbrqcxjb5bmyv.cfd
 0.0.0.0 va.sscapons.cyou
 0.0.0.0 vads.stellaplus.xyz
@@ -12535,9 +12645,11 @@
 0.0.0.0 vivirmasymejor.goaserv.com
 0.0.0.0 vivomusica.goasrv.com
 0.0.0.0 vivreensecurite.goasrv.com
+0.0.0.0 vj5x9j9k.2y8mow8wrzgf45m6yo2o5n.cfd
 0.0.0.0 vk.riptidesheen.qpon
 0.0.0.0 vk3nioyj5b1lywfuf.4kqmkqko3h4l1p.cyou
 0.0.0.0 vkabinete.go-static.info
+0.0.0.0 vkl.9eb7tp7gph77c9htz1hyz188c7im.cfd
 0.0.0.0 vkl.xcxwejblqe92t2eu6xquc3ntp45i.cyou
 0.0.0.0 vklagu.goasrv.com
 0.0.0.0 vkpcjklenh.6nt35vjcbj4qbyug9y1qr.cyou
@@ -12625,6 +12737,7 @@
 0.0.0.0 vv.7vid.net
 0.0.0.0 vv.baithexscind.rest
 0.0.0.0 vw.fizzerbivalve.cfd
+0.0.0.0 vw.proctorswipe.click
 0.0.0.0 vw.tubarexcuses.cfd
 0.0.0.0 vwc9h9.28x81qpf8f3t7jjwbuuz7i169im.cyou
 0.0.0.0 vweuk9vf.hf7mlgjm6twbb5hjyn6b9xi2u.cyou
@@ -12653,6 +12766,7 @@
 0.0.0.0 w124.goaserv.com
 0.0.0.0 w2.umv4un51hvzze92.cyou
 0.0.0.0 w206.go-static.info
+0.0.0.0 w23.m4vrux6x88zwc1.cfd
 0.0.0.0 w4.ctps.go-static.info
 0.0.0.0 w7u31ox8.xyz
 0.0.0.0 wa.hamelmug.cfd
@@ -12721,7 +12835,9 @@
 0.0.0.0 waxperts.goasrv.com
 0.0.0.0 ways.go-static.info
 0.0.0.0 wb.b7ftghx2py1qzfu45iqe5o2q583mqk5lp6n.cyou
+0.0.0.0 wb.joysswotted.click
 0.0.0.0 wb.onflowmayfair.cyou
+0.0.0.0 wb.panbkgd.click
 0.0.0.0 wb2.rgvh8uvn9t11jupkn8y7oiu1pzwun9mtwt.cyou
 0.0.0.0 wb2b.shyzljdxyu.lol
 0.0.0.0 wb3nh.xpex769p5rt2e3hv8r2ur3ehrjxqqik6.cyou
@@ -12834,7 +12950,6 @@
 0.0.0.0 win-rtb2-eu.programmatics.net
 0.0.0.0 win-rtb2-eu.qortex.ai
 0.0.0.0 win-rtb2-eu.webtradingspot.com
-0.0.0.0 win-rtb2-useast.adsync.global
 0.0.0.0 win-rtb2-useast.affinity.net
 0.0.0.0 win-rtb2-useast.afkwa.com
 0.0.0.0 win-rtb2-useast.africonverse.com
@@ -12881,6 +12996,7 @@
 0.0.0.0 wn24hnu6vnqu256ph.h8kgkbtcj1h8frwxyz9j28.cyou
 0.0.0.0 wn5co8rr8m4fy139urkwoh.7ojze6gy31eprr42y.cfd
 0.0.0.0 wny9yxtxejq.rquq6mrlg5jto37qm7t34upoy16f.cyou
+0.0.0.0 wo.podwarecystoid.cfd
 0.0.0.0 wo.riverlayboy.shop
 0.0.0.0 woehv.q646316x63p9xmrrko9pw3iq6zww9mqemte.cyou
 0.0.0.0 wolf.novel.io
@@ -13075,6 +13191,7 @@
 0.0.0.0 www.atab.goaserv.com
 0.0.0.0 www.atev.goaserv.com
 0.0.0.0 www.atlas-3ib.com
+0.0.0.0 www.attentivedetail.com
 0.0.0.0 www.az.tbllem.com
 0.0.0.0 www.az6a8nmuz5vbrgd2.exasrv.com
 0.0.0.0 www.b.hubhubhub.name
@@ -13089,6 +13206,7 @@
 0.0.0.0 www.blyger.hubhubhub.name
 0.0.0.0 www.bombpass.com
 0.0.0.0 www.branchdsp.io
+0.0.0.0 www.brief-kitchen.com
 0.0.0.0 www.budlite.hubhubhub.name
 0.0.0.0 www.businesstoday.goasrv.com
 0.0.0.0 www.bvef.goaserv.com
@@ -13366,6 +13484,7 @@
 0.0.0.0 www.wortige.xyz
 0.0.0.0 www.wsc.go-static.info
 0.0.0.0 www.xses.goaserv.com
+0.0.0.0 www.yawningwinter.com
 0.0.0.0 www.zfuw.go-static.info
 0.0.0.0 www.zoerh.goasrv.com
 0.0.0.0 www.zqwe.ru
@@ -13422,6 +13541,7 @@
 0.0.0.0 x8pngknmmcn.klzf3q7xrolpel2.cyou
 0.0.0.0 x8wu2u1fk88t.cbw1m4lir4761t.cfd
 0.0.0.0 x8y8awcr.xyz
+0.0.0.0 x9cyu364.xyz
 0.0.0.0 x9ert.p6uz6fjn6zvwyzkwk351l.cyou
 0.0.0.0 x9lxz5bz.i9czfiyk9rrylbw48l.cyou
 0.0.0.0 x9mig9p2t.1xjqnc1qtn2ct1ghh.cyou
@@ -13479,6 +13599,7 @@
 0.0.0.0 xml-eu-v4.acertb.com
 0.0.0.0 xml-eu-v4.adbite.com
 0.0.0.0 xml-eu-v4.adcannyxml.com
+0.0.0.0 xml-eu-v4.adconclave.com
 0.0.0.0 xml-eu-v4.adconflux.com
 0.0.0.0 xml-eu-v4.adconverge.com
 0.0.0.0 xml-eu-v4.aderbid.co
@@ -13568,8 +13689,6 @@
 0.0.0.0 xml-eu-v4.cyberpull-place.online
 0.0.0.0 xml-eu-v4.dataverixa.com
 0.0.0.0 xml-eu-v4.deepoceandrop.biz
-0.0.0.0 xml-eu-v4.dmnlks-c.online
-0.0.0.0 xml-eu-v4.dmnlks-d.online
 0.0.0.0 xml-eu-v4.dollopsdigital.com
 0.0.0.0 xml-eu-v4.domclkitize.com
 0.0.0.0 xml-eu-v4.dorsedformed-a.online
@@ -13835,6 +13954,7 @@
 0.0.0.0 xml-eu.cjhdc.online
 0.0.0.0 xml-eu.clearbidtechnologies.com
 0.0.0.0 xml-eu.clickmi.net
+0.0.0.0 xml-eu.clickvoraads.com
 0.0.0.0 xml-eu.clixcrafts.com
 0.0.0.0 xml-eu.clixforads.com
 0.0.0.0 xml-eu.clixvista.com
@@ -14046,7 +14166,6 @@
 0.0.0.0 xml-v4.alpha-shark.pro
 0.0.0.0 xml-v4.amazeadx.com
 0.0.0.0 xml-v4.amplifai.it.com
-0.0.0.0 xml-v4.amtechads.com
 0.0.0.0 xml-v4.antflip-portal.info
 0.0.0.0 xml-v4.anytheengmedia.com
 0.0.0.0 xml-v4.appmonsta.ai
@@ -14114,8 +14233,6 @@
 0.0.0.0 xml-v4.dataverixa.com
 0.0.0.0 xml-v4.deepoceandrop.biz
 0.0.0.0 xml-v4.dlserve.ai
-0.0.0.0 xml-v4.dmnlks-c.online
-0.0.0.0 xml-v4.dmnlks-d.online
 0.0.0.0 xml-v4.dollopsdigital.com
 0.0.0.0 xml-v4.domclkitize.com
 0.0.0.0 xml-v4.dorsedformed-a.online
@@ -14369,6 +14486,7 @@
 0.0.0.0 xml.adfootmedia.com
 0.0.0.0 xml.adglister.com
 0.0.0.0 xml.adgonehefelt.org
+0.0.0.0 xml.adgr1.com
 0.0.0.0 xml.adhunter.media
 0.0.0.0 xml.adjux.com
 0.0.0.0 xml.adkmbc.com
@@ -14488,8 +14606,6 @@
 0.0.0.0 xml.deepoceandrop.biz
 0.0.0.0 xml.dlserve.ai
 0.0.0.0 xml.dmakingsilver.com
-0.0.0.0 xml.dmnlks-c.online
-0.0.0.0 xml.dmnlks-d.online
 0.0.0.0 xml.dollopsdigital.com
 0.0.0.0 xml.domclkitize.com
 0.0.0.0 xml.domxexitize.com
@@ -14869,6 +14985,7 @@
 0.0.0.0 y.gyo5to7w78wvnn9p5qpuje4vem8.cyou
 0.0.0.0 y.sphinxtube.com
 0.0.0.0 y.tbef9izf2m5yztme1hu5web6rwh6cp.cyou
+0.0.0.0 y.wikmyh944o71trkgno8n4okww9e97m.cyou
 0.0.0.0 y2ehvxgs.xyz
 0.0.0.0 y2ig8pvyw52bl.o2t5fhgqxluyw2kphcx7.cfd
 0.0.0.0 y2vfr9mzx7wxqlxvfu.3jgyicowryr7kcm.cyou
@@ -15176,6 +15293,7 @@
 0.0.0.0 ztsssb77.go-static.info
 0.0.0.0 ztvlz.fapnado.xxx
 0.0.0.0 zu.nb.go-static.info
+0.0.0.0 zu.thinksstigmes.rest
 0.0.0.0 zuikuaihuangguanzhengwangkaihu.go-static.info
 0.0.0.0 zulidoodles.go-static.info
 0.0.0.0 zunptttqzjyr.f7t75ekbtq6mcm4f84h8t6u4fkm.cyou
