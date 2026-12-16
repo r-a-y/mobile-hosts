@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Tue, 15 Dec 2026 19:29:10 +0000
+# Last converted - Wed, 16 Dec 2026 11:42:39 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -114988,6 +114988,8 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 analytics.funsites.app
+0.0.0.0 nelo2-col.navercorp.com
 0.0.0.0 analytics.morphe-patches.software
 0.0.0.0 stats.slashed.cloud
 0.0.0.0 sbs-log.cloud.sbs.co.kr
@@ -127089,6 +127091,7 @@
 0.0.0.0 lastanonymous.com
 0.0.0.0 lasttaco.com
 0.0.0.0 laughcloth.com
+0.0.0.0 laughingboot.net
 0.0.0.0 launchjack.com
 0.0.0.0 launchkite.com
 0.0.0.0 lavaorganic.com
@@ -127110,6 +127113,7 @@
 0.0.0.0 lidsmarket.com
 0.0.0.0 lifecoverdirect.com
 0.0.0.0 liftedknowledge.com
+0.0.0.0 lightdiner.com
 0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighttalon.com
