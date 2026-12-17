@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Wed, 16 Dec 2026 11:42:39 +0000
+# Last converted - Thu, 17 Dec 2026 05:44:43 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,7 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 agilesrv.com
 0.0.0.0 service.wemass.com
 0.0.0.0 adultbox.hu
 0.0.0.0 ai-dog-coloring-pages.com
@@ -539,7 +540,6 @@
 0.0.0.0 rsra-ph.cdn-fileserver.com
 0.0.0.0 rsras-ph.cdn-fileserver.com
 0.0.0.0 tg.meitu.com
-0.0.0.0 telemetrydeck.com
 0.0.0.0 usrpubtrk.com
 0.0.0.0 superboosty.com
 0.0.0.0 dyn-rev.app
@@ -114988,6 +114988,7 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 analytics.funsites.app
 0.0.0.0 nelo2-col.navercorp.com
 0.0.0.0 analytics.morphe-patches.software
@@ -124744,6 +124745,9 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
+0.0.0.0 log.elementagames.com
+0.0.0.0 dp-collect.elementagames.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 logging.zozo.com
 0.0.0.0 model-api.learnings.ai
@@ -127124,6 +127128,7 @@
 0.0.0.0 limepeal.com
 0.0.0.0 limitowl.com
 0.0.0.0 limotrolley.com
+0.0.0.0 linkmil.com
 0.0.0.0 linksoutside.com
 0.0.0.0 linkstable.com
 0.0.0.0 littlegeese.com
@@ -127270,6 +127275,7 @@
 0.0.0.0 mimosamajor.com
 0.0.0.0 mincharge.com
 0.0.0.0 mindfulgem.com
+0.0.0.0 minedcoins.com
 0.0.0.0 mineinvoice.com
 0.0.0.0 minibilling.com
 0.0.0.0 minorcattle.com
@@ -127311,6 +127317,7 @@
 0.0.0.0 muddledaftermath.com
 0.0.0.0 muddledmemory.com
 0.0.0.0 muddlingthroughcode.com
+0.0.0.0 muleoutlaw.com
 0.0.0.0 mundanenail.com
 0.0.0.0 mushywaste.com
 0.0.0.0 musicenforcer.com
@@ -127741,6 +127748,7 @@
 0.0.0.0 rememberdiscussion.com
 0.0.0.0 remixbistro.com
 0.0.0.0 remixslot.com
+0.0.0.0 remoterange.com
 0.0.0.0 rentinfinity.com
 0.0.0.0 rentinfrared.com
 0.0.0.0 rentpenny.com
@@ -128559,6 +128567,7 @@
 0.0.0.0 wellgroomedapparel.com
 0.0.0.0 wellgroomedhydrant.com
 0.0.0.0 wellscopy.com
+0.0.0.0 wentasunder.com
 0.0.0.0 westsideglobe.com
 0.0.0.0 whimsicalcanyon.com
 0.0.0.0 whimsicalgrove.com
