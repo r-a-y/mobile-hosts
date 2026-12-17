@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/SpywareFilter/sections/mobile.txt
-# Last converted - Wed, 09 Dec 2026 11:11:02 +0000
+# Last converted - Thu, 17 Dec 2026 05:44:38 +0000
 #
 
 0.0.0.0 adeventtracker.spotify.com
@@ -111,6 +111,9 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
+0.0.0.0 log.elementagames.com
+0.0.0.0 dp-collect.elementagames.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 logging.zozo.com
 0.0.0.0 model-api.learnings.ai
