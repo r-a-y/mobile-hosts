@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Thu, 17 Dec 2026 05:44:43 +0000
+# Last converted - Fri, 18 Dec 2026 05:12:34 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,7 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 rtbtrackie.com
 0.0.0.0 agilesrv.com
 0.0.0.0 service.wemass.com
 0.0.0.0 adultbox.hu
@@ -114988,8 +114989,10 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 tivan.video.yahoo.com
 0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 analytics.funsites.app
+0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 nelo2-col.navercorp.com
 0.0.0.0 analytics.morphe-patches.software
 0.0.0.0 stats.slashed.cloud
@@ -124746,7 +124749,6 @@
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
 0.0.0.0 log.elementagames.com
-0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 evt.red-conversion.com
 0.0.0.0 classify-app-in.allawnos.com
 0.0.0.0 logging.zozo.com
