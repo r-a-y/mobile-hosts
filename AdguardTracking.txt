@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Fri, 18 Dec 2026 05:12:34 +0000
+# Last converted - Sat, 19 Dec 2026 05:01:50 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -124699,7 +124699,6 @@
 0.0.0.0 privacy-sandbox.appsflyersdk.com
 0.0.0.0 gcdsdk.appsflyersdk.com
 0.0.0.0 dlsdk.appsflyersdk.com
-0.0.0.0 lklfwu-inapps.appsflyersdk.com
 0.0.0.0 adrevenue.appsflyer.com
 0.0.0.0 api.appsflyer.com
 0.0.0.0 api2.appsflyer.com
@@ -124748,6 +124747,7 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 log.elementagames.com
 0.0.0.0 evt.red-conversion.com
 0.0.0.0 classify-app-in.allawnos.com
@@ -125762,6 +125762,7 @@
 0.0.0.0 3rdspacetech.com
 0.0.0.0 4jnzhl0d0.com
 0.0.0.0 82o9v830.com
+0.0.0.0 abbeybricks.com
 0.0.0.0 abilityscale.com
 0.0.0.0 abilitytoucan.com
 0.0.0.0 abilityworkout.com
@@ -125935,6 +125936,7 @@
 0.0.0.0 battleburst.com
 0.0.0.0 battlekite.com
 0.0.0.0 bawdybalance.com
+0.0.0.0 beamboons.com
 0.0.0.0 beamvolcano.com
 0.0.0.0 beancontrol.com
 0.0.0.0 beandelight.com
@@ -126003,6 +126005,7 @@
 0.0.0.0 bleedlight.com
 0.0.0.0 blesspizzas.com
 0.0.0.0 blisscalendar.com
+0.0.0.0 blissfulbackyard.com
 0.0.0.0 blissfulcrescendo.com
 0.0.0.0 blissfullagoon.com
 0.0.0.0 blitzcampaigns.com
@@ -126216,6 +126219,7 @@
 0.0.0.0 cloudhustles.com
 0.0.0.0 cloudjumbo.com
 0.0.0.0 cloudninefresh.com
+0.0.0.0 clovehall.com
 0.0.0.0 cloverkeys.com
 0.0.0.0 clumsycar.com
 0.0.0.0 clutchcourses.com
@@ -126743,6 +126747,7 @@
 0.0.0.0 freezingbuilding.com
 0.0.0.0 frequentflesh.com
 0.0.0.0 freshlyhuman.com
+0.0.0.0 freshoutlook.net
 0.0.0.0 friedone.com
 0.0.0.0 friendlycrayon.com
 0.0.0.0 friendlyfold.com
