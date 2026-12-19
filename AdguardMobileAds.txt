@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
-# Last converted - Fri, 18 Dec 2026 05:12:28 +0000
+# Last converted - Sat, 19 Dec 2026 05:01:44 +0000
 #
 
 0.0.0.0 adx-open-service.youku.com
@@ -85,6 +85,15 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 ontontors.com
+0.0.0.0 pavirobe.run
+0.0.0.0 nvskydaro.run
+0.0.0.0 sober.hely.tech
+0.0.0.0 api.fanzz.tech
+0.0.0.0 nuyila-nvp.maraz.tech
+0.0.0.0 manartrol.online
+0.0.0.0 res.xmoky.tech
+0.0.0.0 bridge.beteen.tech
 0.0.0.0 meta.rtb.hurelax.com
 0.0.0.0 api.haobird.site
 0.0.0.0 promo.psvgamestudio.com
