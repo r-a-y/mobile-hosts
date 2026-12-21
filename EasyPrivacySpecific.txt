@@ -1,7 +1,7 @@
 # EasyPrivacySpecific
 #
 # Converted from - https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt
-# Last converted - Sat, 19 Dec 2026 05:01:51 +0000
+# Last converted - Mon, 21 Dec 2026 05:27:54 +0000
 #
 
 0.0.0.0 1rer.hummel.net
@@ -40,6 +40,7 @@
 0.0.0.0 analytics-proxy.springboard.com
 0.0.0.0 analytics-server.arras.cx
 0.0.0.0 analytics-tracking.meetup.com
+0.0.0.0 analytics-v2.eip.telegraph.co.uk
 0.0.0.0 analytics-wcms.joins.net
 0.0.0.0 analytics-zone-1.api.leadfamly.com
 0.0.0.0 analytics.3c5.com
