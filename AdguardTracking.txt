@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Mon, 21 Dec 2026 05:27:52 +0000
+# Last converted - Tue, 22 Dec 2026 06:38:09 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,8 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 g4blin.ru
+0.0.0.0 rmetrics.ru
 0.0.0.0 centinelanalytica.com
 0.0.0.0 rtbtrackie.com
 0.0.0.0 agilesrv.com
@@ -115642,6 +115644,7 @@
 0.0.0.0 e.getbageled.tech
 0.0.0.0 e.getsteerco.com
 0.0.0.0 e.gettankly.app
+0.0.0.0 e.higgsfield.ai
 0.0.0.0 e.homeenergyatlas.com
 0.0.0.0 e.houses-for-sale.co.il
 0.0.0.0 e.incomestories.org
@@ -123071,6 +123074,7 @@
 0.0.0.0 collector.megaxh.com
 0.0.0.0 collector.pi.spectrum.net
 0.0.0.0 collector.prod.expedia.com
+0.0.0.0 collector.pulse-internal-pre.schibsted.io
 0.0.0.0 collector.retailcrm.pro
 0.0.0.0 collector.rn.de
 0.0.0.0 collector.roistat.com
@@ -123182,6 +123186,7 @@
 0.0.0.0 daq0d0aotgq0f.cloudfront.net
 0.0.0.0 data-collector.wefi.com
 0.0.0.0 data.mob.com
+0.0.0.0 dc.schibsted.io
 0.0.0.0 dcs.maxthon.com
 0.0.0.0 dct.mango-office.ru
 0.0.0.0 dd6zx4ibq538k.cloudfront.net
@@ -125924,6 +125929,7 @@
 0.0.0.0 bandborder.com
 0.0.0.0 bandboxprints.com
 0.0.0.0 bannerave.com
+0.0.0.0 banyanweb.com
 0.0.0.0 barbarousbase.com
 0.0.0.0 barbershirts.com
 0.0.0.0 barcodetool.com
@@ -126016,6 +126022,7 @@
 0.0.0.0 blitzcampaigns.com
 0.0.0.0 blockdial.com
 0.0.0.0 bloomsend.com
+0.0.0.0 bloomsfair.com
 0.0.0.0 bluebellbooks.com
 0.0.0.0 bluebirdteam.com
 0.0.0.0 bluecollarmuse.com
@@ -126033,6 +126040,7 @@
 0.0.0.0 boatsbuilding.com
 0.0.0.0 boatssolar.com
 0.0.0.0 boatsvest.com
+0.0.0.0 bogusreality.com
 0.0.0.0 boiledegglabs.com
 0.0.0.0 boilingbeetle.com
 0.0.0.0 boilingcredit.com
@@ -126044,6 +126052,7 @@
 0.0.0.0 bookroadtest.com
 0.0.0.0 boomboomcloud.com
 0.0.0.0 boostbehavior.com
+0.0.0.0 boosterfunnel.com
 0.0.0.0 boredcrown.com
 0.0.0.0 borefee.com
 0.0.0.0 boringberry.com
@@ -126158,6 +126167,7 @@
 0.0.0.0 cattlecommittee.com
 0.0.0.0 cauldronfest.com
 0.0.0.0 causecherry.com
+0.0.0.0 causeguru.com
 0.0.0.0 cautiouscherries.com
 0.0.0.0 cautiouscrate.com
 0.0.0.0 cautiouscredit.com
@@ -126264,6 +126274,7 @@
 0.0.0.0 comfortablecheese.com
 0.0.0.0 commitlogs.com
 0.0.0.0 commswap.com
+0.0.0.0 commzen.com
 0.0.0.0 comparereaction.com
 0.0.0.0 compilework.com
 0.0.0.0 condemnedcomb.com
@@ -126460,6 +126471,7 @@
 0.0.0.0 discopond.com
 0.0.0.0 discreetfield.com
 0.0.0.0 discreetquarter.com
+0.0.0.0 discusfishinfo.com
 0.0.0.0 dispeldesign.com
 0.0.0.0 distantflame.com
 0.0.0.0 distilltable.com
@@ -126529,6 +126541,7 @@
 0.0.0.0 echoturkey.com
 0.0.0.0 economysoil.com
 0.0.0.0 edshowpigs.com
+0.0.0.0 educationbyte.com
 0.0.0.0 educationcar.com
 0.0.0.0 effervescentcoral.com
 0.0.0.0 effervescentvista.com
@@ -126597,6 +126610,7 @@
 0.0.0.0 excitingtub.com
 0.0.0.0 executeknowledge.com
 0.0.0.0 exhibitsneeze.com
+0.0.0.0 existholistic.com
 0.0.0.0 exitblocked.com
 0.0.0.0 expansioneggnog.com
 0.0.0.0 expertfang.com
@@ -126673,6 +126687,7 @@
 0.0.0.0 finalleague.com
 0.0.0.0 finaloptics.com
 0.0.0.0 financefear.com
+0.0.0.0 financepunch.com
 0.0.0.0 findcalculator.com
 0.0.0.0 findpenny.com
 0.0.0.0 findyourdelight.com
@@ -126690,6 +126705,7 @@
 0.0.0.0 fitnessmapper.com
 0.0.0.0 fitnesssponsor.com
 0.0.0.0 fitwithalpine.com
+0.0.0.0 fivebits.net
 0.0.0.0 fiveplusthree.com
 0.0.0.0 fivesidedsquare.com
 0.0.0.0 fixedfold.com
