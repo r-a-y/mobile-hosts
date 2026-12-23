@@ -1,7 +1,7 @@
 # EasyPrivacySpecific
 #
 # Converted from - https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt
-# Last converted - Tue, 22 Dec 2026 06:38:11 +0000
+# Last converted - Wed, 23 Dec 2026 05:53:54 +0000
 #
 
 0.0.0.0 1rer.hummel.net
@@ -92,6 +92,7 @@
 0.0.0.0 analytics.tempy.email
 0.0.0.0 analytics.tomato.gg
 0.0.0.0 analytics.tradedoubler.com
+0.0.0.0 analytics.twitter.com
 0.0.0.0 analytics.vedantu.com
 0.0.0.0 analytics.vgtimes.com
 0.0.0.0 analytics.vinovo.si
@@ -472,6 +473,7 @@
 0.0.0.0 metrics.syf.com
 0.0.0.0 metrics.ted.com
 0.0.0.0 metrics.th.gl
+0.0.0.0 metrics.tresorit.com
 0.0.0.0 metrics.vinted.lt
 0.0.0.0 metricsishare.rediff.com
 0.0.0.0 mi.grubhub.com
