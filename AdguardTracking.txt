@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Tue, 22 Dec 2026 06:38:09 +0000
+# Last converted - Wed, 23 Dec 2026 05:53:52 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,9 +10,9 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 tracker-ec-force.com
 0.0.0.0 g4blin.ru
 0.0.0.0 rmetrics.ru
-0.0.0.0 centinelanalytica.com
 0.0.0.0 rtbtrackie.com
 0.0.0.0 agilesrv.com
 0.0.0.0 service.wemass.com
@@ -67,7 +67,6 @@
 0.0.0.0 nmgassets.com
 0.0.0.0 bids.ws
 0.0.0.0 pv-track.venatus.com
-0.0.0.0 cdn.diginetica.net
 0.0.0.0 clerk-telemetry.com
 0.0.0.0 ghtinc.com
 0.0.0.0 download.gameanalytics.com
@@ -114992,6 +114991,12 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 matomo.5element.by
+0.0.0.0 snap.licdn.com
+0.0.0.0 px.srvcs.tumblr.com
+0.0.0.0 ter-jrnl-na.vidaahub.com
+0.0.0.0 tracking-vss.vidaahub.com
+0.0.0.0 sqm.telemetry.microsoft.com
 0.0.0.0 tivan.video.yahoo.com
 0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 analytics.funsites.app
@@ -125894,9 +125899,12 @@
 0.0.0.0 attractionbanana.com
 0.0.0.0 attractivecap.com
 0.0.0.0 audioarctic.com
+0.0.0.0 autoanew.com
 0.0.0.0 autoappearancetraining.com
+0.0.0.0 autoeffort.com
 0.0.0.0 automaticside.com
 0.0.0.0 automaticturkey.com
+0.0.0.0 autoowns.com
 0.0.0.0 availablerest.com
 0.0.0.0 avalonalbum.com
 0.0.0.0 averageactivity.com
@@ -126252,6 +126260,7 @@
 0.0.0.0 codingunlocked.com
 0.0.0.0 coffeefire.net
 0.0.0.0 coffeesidehustle.com
+0.0.0.0 cohesivemind.com
 0.0.0.0 coldbalance.com
 0.0.0.0 coldcallpro.com
 0.0.0.0 coldcrucible.com
@@ -126484,6 +126493,7 @@
 0.0.0.0 dodgebugs.com
 0.0.0.0 doeeyeddear.com
 0.0.0.0 dogcollarfavourbluff.com
+0.0.0.0 doghunter.net
 0.0.0.0 dollarbouquet.com
 0.0.0.0 dollardelta.com
 0.0.0.0 dollarpuzzle.com
@@ -126710,6 +126720,7 @@
 0.0.0.0 fivesidedsquare.com
 0.0.0.0 fixedfold.com
 0.0.0.0 fjordsand.com
+0.0.0.0 flagsflyforever.com
 0.0.0.0 flakyfeast.com
 0.0.0.0 flameuncle.com
 0.0.0.0 flashtexting.com
