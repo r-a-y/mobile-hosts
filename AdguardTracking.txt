@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Wed, 23 Dec 2026 05:53:52 +0000
+# Last converted - Thu, 24 Dec 2026 05:57:32 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -114991,6 +114991,8 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 px.washingtonpost.com
+0.0.0.0 rt.hwupgrade.it
 0.0.0.0 matomo.5element.by
 0.0.0.0 snap.licdn.com
 0.0.0.0 px.srvcs.tumblr.com
@@ -125904,6 +125906,7 @@
 0.0.0.0 autoeffort.com
 0.0.0.0 automaticside.com
 0.0.0.0 automaticturkey.com
+0.0.0.0 autoooze.com
 0.0.0.0 autoowns.com
 0.0.0.0 availablerest.com
 0.0.0.0 avalonalbum.com
@@ -126621,6 +126624,7 @@
 0.0.0.0 executeknowledge.com
 0.0.0.0 exhibitsneeze.com
 0.0.0.0 existholistic.com
+0.0.0.0 existingwell.com
 0.0.0.0 exitblocked.com
 0.0.0.0 expansioneggnog.com
 0.0.0.0 expertfang.com
@@ -126630,6 +126634,7 @@
 0.0.0.0 extraliner.com
 0.0.0.0 extralocker.com
 0.0.0.0 extramonies.com
+0.0.0.0 extrataco.com
 0.0.0.0 exuberantedge.com
 0.0.0.0 fabcharting.com
 0.0.0.0 fabledglory.com
@@ -126686,6 +126691,7 @@
 0.0.0.0 feralfop.com
 0.0.0.0 fewjuice.com
 0.0.0.0 fewkittens.com
+0.0.0.0 fictioncoop.com
 0.0.0.0 fieldconfig.com
 0.0.0.0 figsprotein.com
 0.0.0.0 figurehunter.net
@@ -126697,6 +126703,7 @@
 0.0.0.0 finalleague.com
 0.0.0.0 finaloptics.com
 0.0.0.0 financefear.com
+0.0.0.0 financegrab.com
 0.0.0.0 financepunch.com
 0.0.0.0 findcalculator.com
 0.0.0.0 findpenny.com
@@ -126749,10 +126756,12 @@
 0.0.0.0 flutteringfireman.com
 0.0.0.0 fluxdecor.com
 0.0.0.0 flyflightstar.com
+0.0.0.0 flyrighttees.com
 0.0.0.0 flystranger.com
 0.0.0.0 flysupercars.com
 0.0.0.0 flyyoung.net
 0.0.0.0 focalvocabulary.com
+0.0.0.0 focusedrider.com
 0.0.0.0 focusfitwear.com
 0.0.0.0 folderplan.com
 0.0.0.0 followborder.com
@@ -126769,6 +126778,7 @@
 0.0.0.0 forgetfulflowers.com
 0.0.0.0 forgetfulsnail.com
 0.0.0.0 fortbeach.com
+0.0.0.0 forthsocial.com
 0.0.0.0 fortunatemark.com
 0.0.0.0 fortyninemaps.com
 0.0.0.0 forwardslashetc.com
@@ -126790,6 +126800,7 @@
 0.0.0.0 friedone.com
 0.0.0.0 friendlycrayon.com
 0.0.0.0 friendlyfold.com
+0.0.0.0 friendlylook.com
 0.0.0.0 frogator.com
 0.0.0.0 fronttoad.com
 0.0.0.0 frozekitchen.com
@@ -126819,6 +126830,7 @@
 0.0.0.0 gamerone.net
 0.0.0.0 gammamaximum.com
 0.0.0.0 gardenovens.com
+0.0.0.0 garterbox.com
 0.0.0.0 gaslessgrapes.com
 0.0.0.0 gaudyairplane.com
 0.0.0.0 gearbubbles.com
@@ -126853,6 +126865,7 @@
 0.0.0.0 glisteningguide.com
 0.0.0.0 glisteningsign.com
 0.0.0.0 glitteringbrook.com
+0.0.0.0 globalgloss.com
 0.0.0.0 globalorders.net
 0.0.0.0 globeaqua.com
 0.0.0.0 gloomyseason.com
@@ -128144,6 +128157,7 @@
 0.0.0.0 spicesonwheels.com
 0.0.0.0 spicevikings.com
 0.0.0.0 spicyframes.com
+0.0.0.0 spicyprints.com
 0.0.0.0 spiffymachine.com
 0.0.0.0 spirebaboon.com
 0.0.0.0 spiredevelop.com
@@ -128373,6 +128387,7 @@
 0.0.0.0 themangotea.com
 0.0.0.0 themegoats.com
 0.0.0.0 themepicker.com
+0.0.0.0 themerun.com
 0.0.0.0 thepetcube.com
 0.0.0.0 thepowerstones.com
 0.0.0.0 therapeuticcars.com
@@ -128667,6 +128682,7 @@
 0.0.0.0 wordchip.com
 0.0.0.0 wordsthatfit.com
 0.0.0.0 workhorsefunds.com
+0.0.0.0 workingeagle.com
 0.0.0.0 workoperation.com
 0.0.0.0 workplacelight.com
 0.0.0.0 workwithdrones.com
