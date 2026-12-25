@@ -1,7 +1,7 @@
 # EasyPrivacySpecific
 #
 # Converted from - https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt
-# Last converted - Wed, 23 Dec 2026 05:53:54 +0000
+# Last converted - Fri, 25 Dec 2026 05:53:09 +0000
 #
 
 0.0.0.0 1rer.hummel.net
@@ -424,6 +424,8 @@
 0.0.0.0 log.hypebeast.com
 0.0.0.0 log.klook.com
 0.0.0.0 log.quora.com
+0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
+0.0.0.0 log.shortbread.console.api.aws
 0.0.0.0 log.snapdeal.com
 0.0.0.0 log.strawpoll.com
 0.0.0.0 log.webnovel.com
@@ -803,6 +805,8 @@
 0.0.0.0 tms.hft.greenchef.com
 0.0.0.0 tms.hft.hellofresh.com
 0.0.0.0 tongji-res.meizu.com
+0.0.0.0 tools.shortbread.analytics.console.aws.a2z.com
+0.0.0.0 tools.shortbread.panorama.console.api.aws
 0.0.0.0 top.wn.com
 0.0.0.0 touch.myntra.com
 0.0.0.0 tr.api.fanbyte.com
