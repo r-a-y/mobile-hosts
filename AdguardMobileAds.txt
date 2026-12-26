@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
-# Last converted - Thu, 24 Dec 2026 05:57:24 +0000
+# Last converted - Sat, 26 Dec 2026 05:45:33 +0000
 #
 
 0.0.0.0 adx-open-service.youku.com
@@ -85,6 +85,25 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 acobt.tech
+0.0.0.0 adeeply.ru
+0.0.0.0 cizaa.tech
+0.0.0.0 companinons.site
+0.0.0.0 cpmmax.site
+0.0.0.0 d10sbd116h2zht.cloudfront.net
+0.0.0.0 deepads.ru
+0.0.0.0 hely.tech
+0.0.0.0 miskyc.tech
+0.0.0.0 okvmm.tech
+0.0.0.0 onegg.site
+0.0.0.0 pckqac.tech
+0.0.0.0 stamye.tech
+0.0.0.0 successwe.site
+0.0.0.0 topnotchs.tech
+0.0.0.0 trk.appleads.ru
+0.0.0.0 zoly.tech
+0.0.0.0 zxphiz.tech
+0.0.0.0 service-ads-api.tver.jp
 0.0.0.0 ads-sams.roocdn.com
 0.0.0.0 ontontors.com
 0.0.0.0 pavirobe.run
@@ -173,9 +192,6 @@
 0.0.0.0 tbiwtech.com
 0.0.0.0 impbid.com
 0.0.0.0 bidsms.com
-0.0.0.0 zxphiz.tech
-0.0.0.0 zoly.tech
-0.0.0.0 adeeply.ru
 0.0.0.0 datafinder-beacon.starii-rover.com
 0.0.0.0 ads-bridge.pixocial.com
 0.0.0.0 freewheel-jitt.sanoma.fi
@@ -904,6 +920,9 @@
 0.0.0.0 zedo.com
 0.0.0.0 deloton.com
 0.0.0.0 oclasrv.com
+0.0.0.0 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+0.0.0.0 ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
+0.0.0.0 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 0.0.0.0 n152adserv.com
 0.0.0.0 smilered.com
 0.0.0.0 cloudads-a.akamaihd.net
