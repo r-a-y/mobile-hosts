@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Sat, 26 Dec 2026 05:45:39 +0000
+# Last converted - Sun, 27 Dec 2026 05:37:00 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,7 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 npmcache.com
 0.0.0.0 tracker-ec-force.com
 0.0.0.0 g4blin.ru
 0.0.0.0 rmetrics.ru
@@ -125016,6 +125017,7 @@
 0.0.0.0 agonyshark.com
 0.0.0.0 agreeablearch.com
 0.0.0.0 agreeabletouch.com
+0.0.0.0 ahaphim.com
 0.0.0.0 aheadday.com
 0.0.0.0 aheadgrow.com
 0.0.0.0 ahousewaits.com
@@ -125087,6 +125089,7 @@
 0.0.0.0 aspiringapples.com
 0.0.0.0 aspiringattempt.com
 0.0.0.0 aspiringtoy.com
+0.0.0.0 assistingauto.com
 0.0.0.0 assuredroute.com
 0.0.0.0 astonishingfood.com
 0.0.0.0 astralhustle.com
@@ -125149,6 +125152,7 @@
 0.0.0.0 basketballbelieve.com
 0.0.0.0 baskettexture.com
 0.0.0.0 bastingart.com
+0.0.0.0 bathchannel.com
 0.0.0.0 battleburst.com
 0.0.0.0 battlekite.com
 0.0.0.0 bawdybalance.com
@@ -125706,6 +125710,7 @@
 0.0.0.0 dotshellmain.com
 0.0.0.0 doubtdrawer.com
 0.0.0.0 dq95d35.com
+0.0.0.0 draftsbox.com
 0.0.0.0 dragcal.com
 0.0.0.0 dragonbats.com
 0.0.0.0 dragonlace.net
@@ -126019,6 +126024,7 @@
 0.0.0.0 funoverbored.com
 0.0.0.0 funoverflow.com
 0.0.0.0 funtoyplanet.com
+0.0.0.0 funwithamber.com
 0.0.0.0 furiousvinyl.com
 0.0.0.0 furryfork.com
 0.0.0.0 fusedcontent.com
@@ -126229,6 +126235,7 @@
 0.0.0.0 hypnoticwound.com
 0.0.0.0 hystericalcloth.com
 0.0.0.0 hystericalfinger.com
+0.0.0.0 icebinder.com
 0.0.0.0 icywinter.com
 0.0.0.0 ideamornings.com
 0.0.0.0 idlecollect.com
@@ -126357,6 +126364,7 @@
 0.0.0.0 landwestern.com
 0.0.0.0 largebrass.com
 0.0.0.0 largetony.com
+0.0.0.0 lashparlor.com
 0.0.0.0 lastanonymous.com
 0.0.0.0 lasttaco.com
 0.0.0.0 laughcloth.com
@@ -126375,6 +126383,7 @@
 0.0.0.0 leapquick.com
 0.0.0.0 leftliquid.com
 0.0.0.0 lemonsandjoy.com
+0.0.0.0 lessongoods.com
 0.0.0.0 lessonsnetwork.com
 0.0.0.0 letsruminate.com
 0.0.0.0 libraryfacts.com
@@ -126394,6 +126403,7 @@
 0.0.0.0 limitowl.com
 0.0.0.0 limotrolley.com
 0.0.0.0 linkmil.com
+0.0.0.0 linkpremiere.com
 0.0.0.0 linksoutside.com
 0.0.0.0 linkstable.com
 0.0.0.0 littlegeese.com
@@ -126465,6 +126475,7 @@
 0.0.0.0 maliciousmusic.com
 0.0.0.0 manamoment.com
 0.0.0.0 manateemotors.com
+0.0.0.0 mandalafairy.com
 0.0.0.0 mangamad.com
 0.0.0.0 manilazoo.com
 0.0.0.0 mansempire.com
@@ -127188,6 +127199,7 @@
 0.0.0.0 sendingpanel.com
 0.0.0.0 sendingspire.com
 0.0.0.0 seniordynamic.com
+0.0.0.0 senscal.com
 0.0.0.0 sentinelp.com
 0.0.0.0 sentrymagic.com
 0.0.0.0 separatesort.com
@@ -127398,6 +127410,7 @@
 0.0.0.0 springsnails.com
 0.0.0.0 sproutingbag.com
 0.0.0.0 sprysummit.com
+0.0.0.0 spudgap.com
 0.0.0.0 spuriousair.com
 0.0.0.0 spurioussquirrel.com
 0.0.0.0 spuriousstranger.com
@@ -127481,6 +127494,7 @@
 0.0.0.0 strokesystem.com
 0.0.0.0 strongercity.com
 0.0.0.0 studioalkaline.com
+0.0.0.0 studioportray.com
 0.0.0.0 studycooking.com
 0.0.0.0 stupendoussleet.com
 0.0.0.0 stupendoussnow.com
