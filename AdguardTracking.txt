@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Tue, 29 Dec 2026 06:58:57 +0000
+# Last converted - Wed, 30 Dec 2026 06:10:32 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -10,6 +10,9 @@
 0.0.0.0 ib.snssdk.com
 0.0.0.0 xlog.snssdk.com
 0.0.0.0 log.snssdk.com
+0.0.0.0 analytics2.truyen-hentai.com
+0.0.0.0 track.bidgx.com
+0.0.0.0 srv.bidgx.com
 0.0.0.0 px.brandsystem.group
 0.0.0.0 npmcache.com
 0.0.0.0 tracker-ec-force.com
@@ -116030,6 +116033,13 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 trk2.peatix.com
+0.0.0.0 gif.mb.softbank.jp
+0.0.0.0 kuronekoyamato.webcas.net
+0.0.0.0 ml7.baitoru.com
+0.0.0.0 auth.rainbet.com
+0.0.0.0 auth.rbg.gg
+0.0.0.0 metrics.rbg.gg
 0.0.0.0 realcontent.fprime.at
 0.0.0.0 evt.uchi.ru
 0.0.0.0 m-tag.tver.jp
@@ -125811,6 +125821,7 @@
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
 0.0.0.0 tok.vaicore.xyz
+0.0.0.0 event.ssp.taxssp.com
 0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 log.elementagames.com
 0.0.0.0 evt.red-conversion.com
@@ -127213,10 +127224,12 @@
 0.0.0.0 carbongarden.net
 0.0.0.0 carcheetah.com
 0.0.0.0 carconqueror.com
+0.0.0.0 cardcolleague.com
 0.0.0.0 cardcoyote.com
 0.0.0.0 cardmanor.com
 0.0.0.0 cardmethod.com
 0.0.0.0 cardproducer.com
+0.0.0.0 cardscouting.com
 0.0.0.0 carefuldolls.com
 0.0.0.0 cargrasp.com
 0.0.0.0 caringcast.com
@@ -127287,6 +127300,7 @@
 0.0.0.0 cinemafair.com
 0.0.0.0 circascope.com
 0.0.0.0 circlelevel.com
+0.0.0.0 cispromos.com
 0.0.0.0 citizensactive.com
 0.0.0.0 citydeal.net
 0.0.0.0 clammychicken.com
@@ -127551,6 +127565,7 @@
 0.0.0.0 distributionpocket.com
 0.0.0.0 distributiontomatoes.com
 0.0.0.0 disturbedquiet.com
+0.0.0.0 divadd.com
 0.0.0.0 dockdigestion.com
 0.0.0.0 dockerverse.com
 0.0.0.0 documentstock.com
@@ -127592,6 +127607,7 @@
 0.0.0.0 dualping.com
 0.0.0.0 duckshelf.com
 0.0.0.0 duetcode.com
+0.0.0.0 durablepromo.com
 0.0.0.0 dusthorses.com
 0.0.0.0 dustydime.com
 0.0.0.0 dustyhammer.com
@@ -128038,6 +128054,7 @@
 0.0.0.0 helpflame.com
 0.0.0.0 helpingbits.com
 0.0.0.0 hensonempire.com
+0.0.0.0 hexcask.com
 0.0.0.0 heycomputers.com
 0.0.0.0 heycrate.com
 0.0.0.0 heyhotshots.com
@@ -128366,6 +128383,7 @@
 0.0.0.0 masseurexpress.com
 0.0.0.0 massivemark.com
 0.0.0.0 masterenter.com
+0.0.0.0 matelike.com
 0.0.0.0 materialisticmoon.com
 0.0.0.0 materialmilk.com
 0.0.0.0 materialparcel.com
@@ -128685,6 +128703,7 @@
 0.0.0.0 piquantvortex.com
 0.0.0.0 piratekarma.com
 0.0.0.0 pitmanmusic.com
+0.0.0.0 pitykitty.com
 0.0.0.0 pivotfresh.com
 0.0.0.0 pixeledhub.com
 0.0.0.0 pixelmoonstudio.com
@@ -128806,6 +128825,7 @@
 0.0.0.0 puritytowers.com
 0.0.0.0 purposepipe.com
 0.0.0.0 pursuitwomen.com
+0.0.0.0 pyramidarts.net
 0.0.0.0 q20jqurls0y7gk8.info
 0.0.0.0 quadquality.com
 0.0.0.0 quantifygolf.com
@@ -128926,6 +128946,7 @@
 0.0.0.0 retrievemint.com
 0.0.0.0 retrocrypt.com
 0.0.0.0 retrorays.com
+0.0.0.0 retrorecap.com
 0.0.0.0 reversetickets.com
 0.0.0.0 reviewacousticguitar.com
 0.0.0.0 revivalvoice.com
@@ -129077,6 +129098,7 @@
 0.0.0.0 sendingspire.com
 0.0.0.0 seniordynamic.com
 0.0.0.0 senscal.com
+0.0.0.0 sensorysurvey.com
 0.0.0.0 sentinelp.com
 0.0.0.0 sentrymagic.com
 0.0.0.0 separatesort.com
@@ -129113,6 +129135,7 @@
 0.0.0.0 shirtsidewalk.com
 0.0.0.0 shiveringspot.com
 0.0.0.0 shiverscissors.com
+0.0.0.0 shoalgames.com
 0.0.0.0 shockinggrass.com
 0.0.0.0 shockingship.com
 0.0.0.0 shoeboxclubhouse.com
@@ -129126,6 +129149,7 @@
 0.0.0.0 sicksmash.com
 0.0.0.0 siderain.com
 0.0.0.0 sidetrades.com
+0.0.0.0 sierraflow.net
 0.0.0.0 sierrakermit.com
 0.0.0.0 sigmawizard.com
 0.0.0.0 signalartists.com
@@ -129549,6 +129573,7 @@
 0.0.0.0 toolcapital.com
 0.0.0.0 toolforthought.com
 0.0.0.0 topcrazypress.com
+0.0.0.0 topfishingadvice.com
 0.0.0.0 topicalcartel.com
 0.0.0.0 topicjungle.com
 0.0.0.0 topicspin.com
