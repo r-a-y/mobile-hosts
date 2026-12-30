@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt
-# Last converted - Sat, 26 Dec 2026 05:45:33 +0000
+# Last converted - Wed, 30 Dec 2026 06:10:25 +0000
 #
 
 0.0.0.0 adx-open-service.youku.com
@@ -85,6 +85,11 @@
 0.0.0.0 startup.mobile.yandex.net
 0.0.0.0 startup.mobile.webvisor.com
 0.0.0.0 startup-mobile.ap.yandex-net.ru
+0.0.0.0 rtbai.com
+0.0.0.0 taxssp.com
+0.0.0.0 adx.frumdle.com
+0.0.0.0 ssp.taxsdk.com
+0.0.0.0 ssp.taxsdkgo.com
 0.0.0.0 acobt.tech
 0.0.0.0 adeeply.ru
 0.0.0.0 cizaa.tech
