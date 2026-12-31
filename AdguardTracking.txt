@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Wed, 30 Dec 2026 06:10:32 +0000
+# Last converted - Thu, 31 Dec 2026 06:09:20 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -116040,6 +116040,13 @@
 0.0.0.0 auth.rainbet.com
 0.0.0.0 auth.rbg.gg
 0.0.0.0 metrics.rbg.gg
+0.0.0.0 matt.mercadolibre.com.mx
+0.0.0.0 melidata.mercadolibre.com
+0.0.0.0 melidata.mercadopago.com
+0.0.0.0 melidata.mercadopago.com.mx
+0.0.0.0 melidata.mercadoshops.com.mx
+0.0.0.0 melidata.metroscubicos.com.mx
+0.0.0.0 mssevents.mercadolibre.com.mx
 0.0.0.0 realcontent.fprime.at
 0.0.0.0 evt.uchi.ru
 0.0.0.0 m-tag.tver.jp
@@ -126865,6 +126872,7 @@
 0.0.0.0 actuallysheep.com
 0.0.0.0 actuallysnake.com
 0.0.0.0 adamantsnail.com
+0.0.0.0 adddiv.com
 0.0.0.0 addictedattention.com
 0.0.0.0 addmoves.com
 0.0.0.0 addressfriend.com
@@ -126932,6 +126940,7 @@
 0.0.0.0 annoyingclover.com
 0.0.0.0 anontimes.com
 0.0.0.0 answerswave.com
+0.0.0.0 antcarter.com
 0.0.0.0 anxiousapples.com
 0.0.0.0 apeorganics.com
 0.0.0.0 applocus.com
@@ -127029,6 +127038,7 @@
 0.0.0.0 beasthabits.com
 0.0.0.0 beautifulrope.com
 0.0.0.0 beautylulu.com
+0.0.0.0 becksted.net
 0.0.0.0 becomemummy.com
 0.0.0.0 beddingdownbaby.com
 0.0.0.0 bedsberry.com
@@ -127068,6 +127078,7 @@
 0.0.0.0 bigworldfashion.com
 0.0.0.0 bijouxbee.com
 0.0.0.0 bikeexerciser.com
+0.0.0.0 bikenapped.com
 0.0.0.0 bikeparade.net
 0.0.0.0 bikepaws.com
 0.0.0.0 bikesboard.com
@@ -127189,6 +127200,7 @@
 0.0.0.0 butterbulb.com
 0.0.0.0 butterburst.com
 0.0.0.0 buttonladybug.com
+0.0.0.0 buyerlogy.com
 0.0.0.0 buzzaoutlet.com
 0.0.0.0 buzzfry.com
 0.0.0.0 cabstrategy.com
@@ -127487,6 +127499,7 @@
 0.0.0.0 dancingmarmot.com
 0.0.0.0 dandydune.com
 0.0.0.0 dandyglow.com
+0.0.0.0 dangaholiday.com
 0.0.0.0 dapperdiscussion.com
 0.0.0.0 darkartsyoga.com
 0.0.0.0 darklinear.net
@@ -127683,6 +127696,7 @@
 0.0.0.0 equablekettle.com
 0.0.0.0 errordomain.com
 0.0.0.0 esoterictools.com
+0.0.0.0 essaychambers.com
 0.0.0.0 essaygiants.com
 0.0.0.0 essayplanet.com
 0.0.0.0 essayspin.com
@@ -127790,6 +127804,7 @@
 0.0.0.0 fireworkcamp.com
 0.0.0.0 firmasset.com
 0.0.0.0 firstendpoint.com
+0.0.0.0 firsthoodie.com
 0.0.0.0 firsthoughtstudios.com
 0.0.0.0 firstscreenshot.com
 0.0.0.0 fishersfinds.com
@@ -129545,6 +129560,7 @@
 0.0.0.0 thriftyguru.com
 0.0.0.0 thrillasoft.com
 0.0.0.0 thrivingmarketplace.com
+0.0.0.0 thrownstone.net
 0.0.0.0 ticketaunt.com
 0.0.0.0 ticketjolly.com
 0.0.0.0 ticketsrise.com
@@ -129628,6 +129644,7 @@
 0.0.0.0 turtleface.net
 0.0.0.0 tutorshelf.com
 0.0.0.0 tuxedocard.com
+0.0.0.0 tweetbuddy.com
 0.0.0.0 twelvedawn.com
 0.0.0.0 twentyerr.com
 0.0.0.0 twistboat.com
