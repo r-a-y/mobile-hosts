@@ -1,7 +1,7 @@
 # EasyPrivacySpecific
 #
 # Converted from - https://raw.githubusercontent.com/easylist/easylist/master/easyprivacy/easyprivacy_specific.txt
-# Last converted - Sat, 26 Dec 2026 05:45:41 +0000
+# Last converted - Sat, 02 Jan 2027 05:59:39 +0000
 #
 
 0.0.0.0 1rer.hummel.net
@@ -638,6 +638,7 @@
 0.0.0.0 rum.condenastdigital.com
 0.0.0.0 rv.modanisa.com
 0.0.0.0 rvo-cohesion.healthline.com
+0.0.0.0 s-cdn.anthropic.com
 0.0.0.0 s.gofile.io
 0.0.0.0 s.infogram.com
 0.0.0.0 s.sintra.ai
