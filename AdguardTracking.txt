@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from - https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt
-# Last converted - Fri, 01 Jan 2027 06:44:02 +0000
+# Last converted - Sat, 02 Jan 2027 05:59:38 +0000
 #
 
 0.0.0.0 mon.snssdk.com
@@ -116034,6 +116034,7 @@
 0.0.0.0 wz.allianz.fr
 0.0.0.0 ct.pinterest.com
 0.0.0.0 incoming.telemetry.mozilla.org
+0.0.0.0 s-cdn.anthropic.com
 0.0.0.0 trk2.peatix.com
 0.0.0.0 gif.mb.softbank.jp
 0.0.0.0 kuronekoyamato.webcas.net
@@ -127091,6 +127092,7 @@
 0.0.0.0 billtable.com
 0.0.0.0 binarycrest.com
 0.0.0.0 binarykite.com
+0.0.0.0 binaryshine.com
 0.0.0.0 binspiredtees.com
 0.0.0.0 biocatalysts.net
 0.0.0.0 biologylog.com
@@ -127221,6 +127223,7 @@
 0.0.0.0 calmstudent.com
 0.0.0.0 calvarycards.com
 0.0.0.0 calypsocapsule.com
+0.0.0.0 camelean.com
 0.0.0.0 camelsfestival.com
 0.0.0.0 camelspark.com
 0.0.0.0 campcounselor.net
@@ -127340,6 +127343,7 @@
 0.0.0.0 clovehall.com
 0.0.0.0 cloverkeys.com
 0.0.0.0 clumsycar.com
+0.0.0.0 clustershy.com
 0.0.0.0 clutchcourses.com
 0.0.0.0 coachingalerts.com
 0.0.0.0 coachingprep.com
@@ -127575,6 +127579,7 @@
 0.0.0.0 discjockeys.net
 0.0.0.0 discopond.com
 0.0.0.0 discreetfield.com
+0.0.0.0 discreetmath.com
 0.0.0.0 discreetquarter.com
 0.0.0.0 discusfishinfo.com
 0.0.0.0 dispeldesign.com
@@ -127739,6 +127744,7 @@
 0.0.0.0 fabulousbooking.com
 0.0.0.0 facilitatebreakfast.com
 0.0.0.0 fadedsnow.com
+0.0.0.0 faileveryday.com
 0.0.0.0 fairfeeling.com
 0.0.0.0 fairiesbranch.com
 0.0.0.0 fairygaze.com
@@ -127830,6 +127836,7 @@
 0.0.0.0 flameuncle.com
 0.0.0.0 flashtexting.com
 0.0.0.0 flatpebble.com
+0.0.0.0 flauntsocial.com
 0.0.0.0 fleathecat.com
 0.0.0.0 flightark.com
 0.0.0.0 flimsycircle.com
@@ -127941,6 +127948,7 @@
 0.0.0.0 gaslessgrapes.com
 0.0.0.0 gaudyairplane.com
 0.0.0.0 gearbubbles.com
+0.0.0.0 gearhero.net
 0.0.0.0 geckohost.net
 0.0.0.0 geekactive.com
 0.0.0.0 geekbackyard.com
@@ -128121,6 +128129,7 @@
 0.0.0.0 hostwaves.com
 0.0.0.0 hotelcloset.com
 0.0.0.0 houseahoy.com
+0.0.0.0 houseinto.com
 0.0.0.0 housewheels.com
 0.0.0.0 howdoesthislook.com
 0.0.0.0 howglam.com
@@ -128385,6 +128394,7 @@
 0.0.0.0 manateemotors.com
 0.0.0.0 mandalafairy.com
 0.0.0.0 mangamad.com
+0.0.0.0 mangopinion.com
 0.0.0.0 manilazoo.com
 0.0.0.0 mansempire.com
 0.0.0.0 mansionroar.com
@@ -128770,6 +128780,7 @@
 0.0.0.0 poisedfuel.com
 0.0.0.0 poisedpig.com
 0.0.0.0 poisonoussnakes.com
+0.0.0.0 poketrials.com
 0.0.0.0 polishedcrescent.com
 0.0.0.0 polishedfolly.com
 0.0.0.0 politeplanes.com
@@ -128927,6 +128938,7 @@
 0.0.0.0 recipediner.com
 0.0.0.0 recipepile.net
 0.0.0.0 recipepin.com
+0.0.0.0 recklesscoffee.com
 0.0.0.0 reconditeprison.com
 0.0.0.0 reconditerespect.com
 0.0.0.0 recyclehits.com
@@ -129233,6 +129245,7 @@
 0.0.0.0 smallershops.com
 0.0.0.0 smartbuildnow.com
 0.0.0.0 smartlifecafe.com
+0.0.0.0 smashingants.com
 0.0.0.0 smashquartz.com
 0.0.0.0 smashshoe.com
 0.0.0.0 smashsurprise.com
@@ -129407,6 +129420,7 @@
 0.0.0.0 stockerator.com
 0.0.0.0 stockingsleet.com
 0.0.0.0 stockingsneeze.com
+0.0.0.0 stockspairs.com
 0.0.0.0 stocktheme.com
 0.0.0.0 stomachscience.com
 0.0.0.0 stonepole.com
